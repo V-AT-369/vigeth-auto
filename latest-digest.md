@@ -1,5 +1,5 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-11-28T08:18:06.664574+00:00
+Generated: 2026-11-29T07:51:15.454233+00:00
 
 ## Rostering & Fatigue Management IT Tool
 - Source: UK Find a Tender
