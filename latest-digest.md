@@ -1,5 +1,5 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-11-29T07:51:15.454233+00:00
+Generated: 2026-11-30T08:53:04.867021+00:00
 
 ## Rostering & Fatigue Management IT Tool
 - Source: UK Find a Tender
@@ -403,10 +403,4 @@ Generated: 2026-11-29T07:51:15.454233+00:00
 - Buyer: Milton Keynes City Council
 - Deadline: 2027-01-08T12:00:00+00:00
 - Estimated value: 1018000 GBP
-
-## Case Strategy App
-- Source: UK Find a Tender
-- Buyer: Crown Prosecution Service
-- Deadline: None
-- Estimated value: 1854630 GBP
 
