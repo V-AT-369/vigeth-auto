@@ -1,5 +1,198 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-11-30T08:53:04.867021+00:00
+Generated: 2026-12-01T16:29:38.636370+00:00
+
+## Travel Wales Retail, Marketplace and Licencing Services
+- Source: UK Find a Tender
+- Buyer: Transport for Wales (TFW)
+- Deadline: None
+- Estimated value: 100000.0 GBP
+
+## Search Engine Optimisation (SEO) Services
+- Source: UK Find a Tender
+- Buyer: Transport for Wales (TFW)
+- Deadline: None
+- Estimated value: 600000.0 GBP
+
+## Implementing and Testing a Single Unique Identifier for Children within school MIS – Alpha
+- Source: UK Find a Tender
+- Buyer: Department for Education
+- Deadline: 2027-01-08T16:30:00+00:00
+- Estimated value: 300000 GBP
+
+## Implementing and Testing a Single Unique Identifier for Children within school MIS – Alpha
+- Source: UK Find a Tender
+- Buyer: Department for Education
+- Deadline: 2027-01-08T16:30:00+00:00
+- Estimated value: 300000 GBP
+
+## TVCA-PROC-0977 - Data Platform
+- Source: UK Find a Tender
+- Buyer: Tees Valley Combined Authority
+- Deadline: None
+- Estimated value: 200000.0 GBP
+
+## Preliminary Market Engagement: BSO Estates – Estate Management System
+- Source: UK Find a Tender
+- Buyer: Regional Business Services Organisation Procurement and Logistics Service
+- Deadline: None
+- Estimated value: 1 GBP
+
+## Strategic Thought Leadership Partner (Market Engagement)
+- Source: UK Find a Tender
+- Buyer: Westminster City Council
+- Deadline: None
+- Estimated value: 300000 GBP
+
+## Financial Planning and Analysis (FP & A) tool
+- Source: UK Find a Tender
+- Buyer: West Northamptonshire Council
+- Deadline: None
+
+## Provision of a Managed Service for a Geographic Information System (GIS) Installation
+- Source: UK Find a Tender
+- Buyer: Heritage Fund
+- Deadline: 2027-01-15T12:00:00+00:00
+- Estimated value: 41666.0 GBP
+
+## Future NHS Federated Data Platform - Market Engagement
+- Source: UK Find a Tender
+- Buyer: NHS England
+- Deadline: None
+
+## Provision of Digital Forensics services relating to Digital Storage Devices
+- Source: UK Find a Tender
+- Buyer: The Police and Crime Commissioner for Lincolnshire
+- Deadline: 2027-01-07T12:00:00Z
+- Estimated value: 120000 GBP
+
+## SSSI Tenure Identification and Mapping for 2026 Surveys
+- Source: UK Find a Tender
+- Buyer: Natural England
+- Deadline: 2026-12-15T09:00:00Z
+- Estimated value: 40000 GBP
+
+## Provision of Passport Manufacturing and Personalisation Services
+- Source: UK Find a Tender
+- Buyer: Home Office
+- Deadline: None
+- Estimated value: 480000000 GBP
+
+## AI Growth Zone Programme (1): Delivery of key growth sector AI adoption
+- Source: UK Find a Tender
+- Buyer: North East Combined Authority
+- Deadline: 2027-01-15T17:00:00Z
+- Estimated value: 1250000 GBP
+
+## ID 6539628 Invest Northern Ireland Customer Relation Management (CRM) System
+- Source: UK Find a Tender
+- Buyer: Invest Northern Ireland
+- Deadline: 2027-01-18T15:00:00+00:00
+- Estimated value: 19000000 GBP
+
+## Hybrid mail offsite Solution
+- Source: UK Find a Tender
+- Buyer: Bournemouth, Christchurch and Poole Council
+- Deadline: None
+- Estimated value: 4900000 GBP
+
+## Laboratory Information Management System services
+- Source: UK Find a Tender
+- Buyer: Digital Health and Care Wales
+- Deadline: None
+
+## Social Program Management (SPM) Framework Agreement - Contract Notice
+- Source: UK Find a Tender
+- Buyer: Social Security Scotland
+- Deadline: None
+
+## Peaks & Plains - Asset Management System Replacement
+- Source: UK Find a Tender
+- Buyer: Cheshire Peaks and Plains Housing Trust Limited
+- Deadline: 2027-01-08T23:59:59Z
+- Estimated value: 600000 GBP
+
+## Supply, Installation and Maintenance of Facial Recognition Cameras
+- Source: UK Find a Tender
+- Buyer: The Mayor's Office for Policing and Crime
+- Deadline: None
+
+## UK_1550 - Alumni UK Hubspot Project
+- Source: UK Find a Tender
+- Buyer: British Council
+- Deadline: 2027-01-18T12:00:00Z
+- Estimated value: 450000.0 GBP
+
+## Rostering & Fatigue Management IT Tool
+- Source: UK Find a Tender
+- Buyer: Transport for London
+- Deadline: None
+- Estimated value: 800000 GBP
+
+## PRJ-1401 Microsoft Unified Support
+- Source: UK Find a Tender
+- Buyer: Digital Health and Care Wales
+- Deadline: None
+- Estimated value: 5000000.0 GBP
+
+## Preliminary Market Engagement - Estates and Facilities Professional Services
+- Source: UK Find a Tender
+- Buyer: Crescent Purchasing Consortium Limited
+- Deadline: None
+
+## Digital development partner and content management system platform implementation
+- Source: UK Find a Tender
+- Buyer: THE UNITED KINGDOM SPORTS COUNCIL
+- Deadline: 2026-12-11T15:00:00Z
+- Estimated value: 258333 GBP
+
+## Customer Mobile Application
+- Source: UK Find a Tender
+- Buyer: Great Places Housing Group Limited
+- Deadline: None
+
+## Building Management System (BMS)
+- Source: UK Find a Tender
+- Buyer: SOMERSET NHS FOUNDATION TRUST
+- Deadline: 2026-12-21T10:00:00Z
+- Estimated value: 1200000 GBP
+
+## Surrey Spatial Development Strategy (SDS) Digital Platform
+- Source: UK Find a Tender
+- Buyer: Surrey County Council
+- Deadline: None
+
+## PL26/122 - LCC - IDTA
+- Source: UK Find a Tender
+- Buyer: Lincolnshire County Council
+- Deadline: 2027-01-15T17:00:00Z
+
+## PL26/122 - LCC - IDTA
+- Source: UK Find a Tender
+- Buyer: Lincolnshire County Council
+- Deadline: 2027-01-15T17:00:00Z
+
+## Income Management System for Bus Franchising (UK2 Notice)
+- Source: UK Find a Tender
+- Buyer: West Midlands Combined Authority
+- Deadline: None
+
+## Public Sector Broadband Aggregation (PSBA) 3
+- Source: UK Find a Tender
+- Buyer: Llywodraeth Cymru / Welsh Government
+- Deadline: None
+- Estimated value: 700000000 GBP
+
+## Provision of a solution for understanding passenger demand using data and analytics
+- Source: UK Find a Tender
+- Buyer: NETWORK RAIL INFRASTRUCTURE LIMITED
+- Deadline: 2027-01-04T23:59:00+00:00
+- Estimated value: 8250000 GBP
+
+## Integrated Care Management, Staff/Resource Rostering and Call Management Solution
+- Source: UK Find a Tender
+- Buyer: Denbighshire County Council
+- Deadline: None
+- Estimated value: 1.0 GBP
 
 ## Rostering & Fatigue Management IT Tool
 - Source: UK Find a Tender
@@ -224,183 +417,4 @@ Generated: 2026-11-30T08:53:04.867021+00:00
 - Source: UK Find a Tender
 - Buyer: Department of Health & Social Care
 - Deadline: None
-
-## Alarm Receiving Centre Call Handling System_
-- Source: UK Find a Tender
-- Buyer: North Hertfordshire District Council
-- Deadline: 2027-01-25T12:00:00+00:00
-- Estimated value: 2000000 GBP
-
-## Network Managed Service
-- Source: UK Find a Tender
-- Buyer: Corporate Officer of the House of Commons
-- Deadline: None
-
-## NNLC816 - Strategic Technology Services Partner
-- Source: UK Find a Tender
-- Buyer: United Kingdom National Nuclear Laboratory
-- Deadline: None
-- Estimated value: 8333333.0 GBP
-
-## Fleet Replacement Consultancy
-- Source: UK Find a Tender
-- Buyer: Transport for Wales Rail Limited (Utility Buyer)
-- Deadline: 2027-01-15T12:00:00+00:00
-- Estimated value: 1500000.0 GBP
-
-## Apprenticeship Management Solution
-- Source: UK Find a Tender
-- Buyer: Birmingham City University
-- Deadline: 2027-01-08T12:00:00Z
-
-## Microsoft Fabric implementation and Data Platform
-- Source: UK Find a Tender
-- Buyer: CalMac Ferries Limited
-- Deadline: None
-
-## Spectrum Licensing Solution
-- Source: UK Find a Tender
-- Buyer: Ofcom
-- Deadline: None
-
-## National School of Government and Public Services
-- Source: UK Find a Tender
-- Buyer: Cabinet Office
-- Deadline: None
-
-## HAR6214 Victoria Park Lido 
-- Source: UK Find a Tender
-- Buyer: Tower Hamlets
-- Deadline: None
-- Estimated value: 2350000.0 GBP
-
-## Provision of a White Label Jobs Board Solution for WMjobs.co.uk (W198)
-- Source: UK Find a Tender
-- Buyer: West Midlands Employers
-- Deadline: 2026-12-21T12:00:00+00:00
-
-## National School of Government and Public Services
-- Source: UK Find a Tender
-- Buyer: Cabinet Office
-- Deadline: None
-
-## National School of Government and Public Services
-- Source: UK Find a Tender
-- Buyer: Cabinet Office
-- Deadline: None
-
-## CSP27042 - Data broker (DPI)
-- Source: UK Find a Tender
-- Buyer: Department for Science, Innovation & Technology
-- Deadline: None
-- Estimated value: 100000 GBP
-
-## Evesham Riverside Regeneration Landmark Residential-led Development Opportunity
-- Source: UK Find a Tender
-- Buyer: Wychavon District Council
-- Deadline: None
-- Estimated value: 38500000 GBP
-
-## HCC - 11/26 - Preliminary Market Engagement for the Provision of Transport, Infrastructure and Planning Services
-- Source: UK Find a Tender
-- Buyer: Hertfordshire County Council
-- Deadline: None
-
-## Managed Cardiac Private Patient Unit (PPU) Services - Preliminary Market Engagement
-- Source: UK Find a Tender
-- Buyer: Mid and South Essex NHS Foundation Trust
-- Deadline: None
-- Estimated value: 0.01 GBP
-
-## Provision of Leadership Learning Platform
-- Source: UK Find a Tender
-- Buyer: COLLEGE OF POLICING LIMITED
-- Deadline: None
-- Estimated value: 1041666 GBP
-
-## Hydraulic Modelling Tooling - Market Engagement
-- Source: UK Find a Tender
-- Buyer: Anglian Water Services Limited
-- Deadline: None
-- Estimated value: 1500000 GBP
-
-## Hydraulic Modelling Tooling - Market Engagement
-- Source: UK Find a Tender
-- Buyer: Anglian Water Services Limited
-- Deadline: None
-- Estimated value: 1500000 GBP
-
-## Data Archiving & Storage
-- Source: UK Find a Tender
-- Buyer: NHS Blood and Transplant
-- Deadline: None
-- Estimated value: 1500000.0 GBP
-
-## 716003550- CCCT891 Airworthiness Issues Management System (AIMS) Phase 2
-- Source: UK Find a Tender
-- Buyer: Defence Equipment and Support
-- Deadline: None
-- Estimated value: 5500000 GBP
-
-## Learning and Competency Management System
-- Source: UK Find a Tender
-- Buyer: West Mercia Police and Crime Commissioner
-- Deadline: None
-
-## Agent Management Platform PIN Notice
-- Source: UK Find a Tender
-- Buyer: Abertay University
-- Deadline: None
-- Estimated value: 50000 GBP
-
-## LEGO299 End-to-End Reporting, Budgeting, Forecasting and Financial Reporting Solution
-- Source: UK Find a Tender
-- Buyer: The Office for Legal Complaints
-- Deadline: 2026-11-30T16:00:00Z
-- Estimated value: 100000 GBP
-
-## Network Micro-Segmentation
-- Source: UK Find a Tender
-- Buyer: Senedd Cymru / Welsh Parliament
-- Deadline: None
-- Estimated value: 400000.0 GBP
-
-## SAS Data Managed Advanced
-- Source: UK Find a Tender
-- Buyer: The Mayor's Office for Policing and Crime
-- Deadline: None
-
-## MET Map service
-- Source: UK Find a Tender
-- Buyer: The Mayor's Office for Policing and Crime
-- Deadline: None
-
-## Enterprise Search
-- Source: UK Find a Tender
-- Buyer: Mayor's Office for Policing and Crime
-- Deadline: None
-- Estimated value: 5000000 GBP
-
-## SONI090 – Client-Side Advisor
-- Source: UK Find a Tender
-- Buyer: SONI Ltd
-- Deadline: 2026-11-25T12:00:00+00:00
-- Estimated value: 6300000.0 GBP
-
-## Fleet Replacement Consultancy
-- Source: UK Find a Tender
-- Buyer: Transport for Wales Rail Limited (Utility Buyer)
-- Deadline: 2027-01-15T12:00:00+00:00
-- Estimated value: 1500000.0 GBP
-
-## ​​DIG-Technical Advisory Services In Relation to Digital Infrastructure Programmes & Projects In Scotland​
-- Source: UK Find a Tender
-- Buyer: Scottish Government
-- Deadline: None
-
-## Education Software
-- Source: UK Find a Tender
-- Buyer: Milton Keynes City Council
-- Deadline: 2027-01-08T12:00:00+00:00
-- Estimated value: 1018000 GBP
 
