@@ -1,5 +1,214 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-01T16:29:38.636370+00:00
+Generated: 2026-12-02T21:55:14.028054+00:00
+
+## IT SUPPORT SERVICE TO THE NORTH LONDON CORONER'S JURISDICTION
+- Source: UK Find a Tender
+- Buyer: London Borough of Haringey
+- Deadline: 2027-01-11T23:59:00Z
+- Estimated value: 250000 GBP
+
+## Higher Education Networking Supply and Services 3 (HENSS3)
+- Source: UK Find a Tender
+- Buyer: NEUPC Ltd (North Eastern Universities Purchasing Consortium)
+- Deadline: None
+- Estimated value: 80000000.0 GBP
+
+## IT SUPPORT SERVICE TO THE NORTH LONDON CORONER'S JURISDICTION
+- Source: UK Find a Tender
+- Buyer: London Borough of Haringey
+- Deadline: 2027-01-11T23:59:59Z
+- Estimated value: 250000 GBP
+
+## IT SUPPORT SERVICE TO THE NORTH LONDON CORONER'S JURISDICTION
+- Source: UK Find a Tender
+- Buyer: London Borough of Haringey
+- Deadline: 2027-01-11T23:59:59Z
+- Estimated value: 250000 GBP
+
+## Control Testing Laboratory Information Management
+- Source: UK Find a Tender
+- Buyer: MHRA
+- Deadline: None
+
+## DIGITAL TOOL: Standards for Health and Well-being Promoting Schools in Wales
+- Source: UK Find a Tender
+- Buyer: Public Health Wales NHS Trust
+- Deadline: None
+- Estimated value: 25000.0 GBP
+
+## Digital Tool to Support School Self-Review in Wales
+- Source: UK Find a Tender
+- Buyer: Public Health Wales NHS Trust
+- Deadline: None
+- Estimated value: 25000.0 GBP
+
+## Lowestoft Town Hall Website Design and Development
+- Source: UK Find a Tender
+- Buyer: Lowestoft Town Council
+- Deadline: 2027-01-04T23:59:59Z
+- Estimated value: 20000 GBP
+
+## Digital Voice of the Child
+- Source: UK Find a Tender
+- Buyer: City of York Council
+- Deadline: None
+
+## Pre market engagement Legal Case Management System
+- Source: UK Find a Tender
+- Buyer: London Borough of Croydon
+- Deadline: None
+
+## Cyber Supplier and Third Party Risk Management capability - Market Engagement
+- Source: UK Find a Tender
+- Buyer: NHS England
+- Deadline: None
+- Estimated value: 5000000.0 GBP
+
+## Cyber Supplier and Third Party Risk Management capability - Market Engagement
+- Source: UK Find a Tender
+- Buyer: NHS England
+- Deadline: None
+- Estimated value: 5000000.0 GBP
+
+## Cyber Supplier and Third Party Risk Management capability - Market Engagement
+- Source: UK Find a Tender
+- Buyer: NHS England
+- Deadline: None
+- Estimated value: 5000000.0 GBP
+
+## Revenue Protection Enforcement System (RPES)
+- Source: UK Find a Tender
+- Buyer: Transpennine Trains Limited
+- Deadline: None
+- Estimated value: 10000000.0 GBP
+
+## Revenue Protection Enforcement System (RPES)
+- Source: UK Find a Tender
+- Buyer: Transpennine Trains Limited
+- Deadline: None
+- Estimated value: 10000000.0 GBP
+
+## Video Analytics Capability
+- Source: UK Find a Tender
+- Buyer: Mayor's Office for Policing and Crime
+- Deadline: None
+
+## UK2 - Deployable Maritime Secure Analysis Capability – Preliminary Market Engagement
+- Source: UK Find a Tender
+- Buyer: Ministry of Defence
+- Deadline: None
+- Estimated value: 1 GBP
+
+## Digital Capability Framework
+- Source: UK Find a Tender
+- Buyer: FCA
+- Deadline: None
+- Estimated value: 647371207.05 GBP
+
+## ID 6575748 - DFE – OITFET - Provision, Implementation, and Support of a Case Management System, Customer Portal and Integration with a Public Register
+- Source: UK Find a Tender
+- Buyer: Department for the Economy
+- Deadline: 2026-12-11T15:00:00+00:00
+- Estimated value: 3506954 GBP
+
+## Control Testing Laboratory Information Management
+- Source: UK Find a Tender
+- Buyer: MHRA
+- Deadline: 2027-04-07T14:00:00+01:00
+
+## Pay as You Go Application Management Support for Workday
+- Source: UK Find a Tender
+- Buyer: Clarion Housing Group
+- Deadline: None
+
+## Public Sector Cloud Infrastructure
+- Source: UK Find a Tender
+- Buyer: Government Commercial Agency
+- Deadline: None
+- Estimated value: 8333333333 GBP
+
+## Public Sector Cloud Infrastructure
+- Source: UK Find a Tender
+- Buyer: Government Commercial Agency
+- Deadline: None
+- Estimated value: 8333333333 GBP
+
+## sPFM (Sourced Plasma for Medicines) Collection Technology
+- Source: UK Find a Tender
+- Buyer: NHS Blood and Transplant
+- Deadline: 2027-01-15T12:00:00Z
+- Estimated value: 90000000.0 GBP
+
+## ESNEFT3470 Future information and document management strategy RFI
+- Source: UK Find a Tender
+- Buyer: East Suffolk and North Essex NHS Foundation Trust
+- Deadline: None
+
+## Treasury Management System
+- Source: UK Find a Tender
+- Buyer: Eastlight Community Homes
+- Deadline: None
+- Estimated value: 210000.0 GBP
+
+## Safety Management Software
+- Source: UK Find a Tender
+- Buyer: Transport for Wales Rail Limited (Utility Buyer)
+- Deadline: None
+- Estimated value: 306210.0 GBP
+
+## Class 230 Remote Condition Monitoring
+- Source: UK Find a Tender
+- Buyer: Transport for Wales Rail Limited (Utility Buyer)
+- Deadline: None
+- Estimated value: 350000.0 GBP
+
+## On Train Wi-Fi Support & Maintenance
+- Source: UK Find a Tender
+- Buyer: Transport for Wales Rail Limited (Utility Buyer)
+- Deadline: None
+- Estimated value: 2242363.0 GBP
+
+## Rail Operations Systems, Train miles, Crew Plan
+- Source: UK Find a Tender
+- Buyer: Transport for Wales Rail Limited (Utility Buyer)
+- Deadline: None
+- Estimated value: 3268000.0 GBP
+
+## Provision of web hosting, maintenance, support and development of the EA Corporate website, microsite and sub domains
+- Source: UK Find a Tender
+- Buyer: the Education Authority
+- Deadline: None
+- Estimated value: 700000 GBP
+
+## Train Operations, Scheduling and Resourcing System 
+- Source: UK Find a Tender
+- Buyer: Transport for Wales Rail Limited (Utility Buyer)
+- Deadline: None
+- Estimated value: 5892566.0 GBP
+
+## TENDER FOR A FRAMEWORK FOR BID WRITING SERVICES FOR STRATEGIC CAPITAL PROJECTS REF: 2627 TNDR CP 002
+- Source: UK Find a Tender
+- Buyer: Fermanagh and Omagh District Council
+- Deadline: 2027-01-14T12:00:00+00:00
+- Estimated value: 150000 GBP
+
+## Human Resources and Payroll Information System - Software licencing and maintenance
+- Source: UK Find a Tender
+- Buyer: Transport for Wales (TFW)
+- Deadline: None
+- Estimated value: 1800000.0 GBP
+
+## Employee and Recognition Platform 
+- Source: UK Find a Tender
+- Buyer: Transport for Wales (TFW)
+- Deadline: None
+- Estimated value: 434000.0 GBP
+
+## Bus Network Performance System
+- Source: UK Find a Tender
+- Buyer: Transport for Wales (TFW)
+- Deadline: None
+- Estimated value: 4000000.0 GBP
 
 ## Travel Wales Retail, Marketplace and Licencing Services
 - Source: UK Find a Tender
@@ -329,92 +538,4 @@ Generated: 2026-12-01T16:29:38.636370+00:00
 - Buyer: Digital Health & Care Wales
 - Deadline: None
 - Estimated value: 200000.0 GBP
-
-## Civica - Data Complaints, DPIAs & Incident  Breach MGMT
-- Source: UK Find a Tender
-- Buyer: NHS Wales Shared Services Partnership-Procurement Services (hosted by Velindre University NHS Trust)
-- Deadline: None
-
-## Digital Technology Services Resources Framework
-- Source: UK Find a Tender
-- Buyer: the Education Authority
-- Deadline: None
-- Estimated value: 3000000 GBP
-
-## Preliminary Market Engagement - Corporate Performance Management and Governance, Risk & Compliance System
-- Source: UK Find a Tender
-- Buyer: Plus Dane Housing Limited
-- Deadline: None
-
-## SolarWinds
-- Source: UK Find a Tender
-- Buyer: NHS Wales Shared Services Partnership-Procurement Services (hosted by Velindre University NHS Trust)
-- Deadline: None
-
-## Improving Health data for Violence Prevention
-- Source: UK Find a Tender
-- Buyer: Police and Crime Commissioner for West Midlands
-- Deadline: None
-- Estimated value: 20000 GBP
-
-## Engineering Information Management Systems – Product Lifecycle Management
-- Source: UK Find a Tender
-- Buyer: Transport for London
-- Deadline: None
-
-## The Fosterline Service
-- Source: UK Find a Tender
-- Buyer: Department for Education
-- Deadline: 2027-01-07T12:00:00+00:00
-- Estimated value: 551666.67 GBP
-
-## 715727500 Project VISCOUNT
-- Source: UK Find a Tender
-- Buyer: Ministry of Defence
-- Deadline: None
-- Estimated value: 7686000 GBP
-
-## GMPF - Cyber Partner
-- Source: UK Find a Tender
-- Buyer: Tameside Metropolitan Borough Council
-- Deadline: None
-
-## Provision of a solution for understanding passenger demand using data and analytics
-- Source: UK Find a Tender
-- Buyer: NETWORK RAIL INFRASTRUCTURE LIMITED
-- Deadline: 2027-01-04T23:59:00+00:00
-- Estimated value: 8250000 GBP
-
-## CRM platform licences and support – competitive call-off under G-Cloud 15
-- Source: UK Find a Tender
-- Buyer: Waste & Resources Action Programme
-- Deadline: 2027-01-12T23:45:00+00:00
-
-## NNLC816 - Strategic Technology Services Partner
-- Source: UK Find a Tender
-- Buyer: United Kingdom National Nuclear Laboratory
-- Deadline: None
-- Estimated value: 8333333.0 GBP
-
-## Provision of a solution for understanding passenger demand using data and analytics
-- Source: UK Find a Tender
-- Buyer: NETWORK RAIL INFRASTRUCTURE LIMITED
-- Deadline: 2027-01-04T23:59:00+00:00
-- Estimated value: 8250000 GBP
-
-## SONI095 Managed Service - Security Operations Centre
-- Source: UK Find a Tender
-- Buyer: SONI Ltd
-- Deadline: None
-- Estimated value: 17600000.0 GBP
-
-## Remote Health Monitoring - Interim Contract
-- Source: UK Find a Tender
-- Buyer: The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)
-- Deadline: None
-
-## DHSC: Mental Health of Children and Young People (MHCYP) Survey
-- Source: UK Find a Tender
-- Buyer: Department of Health & Social Care
-- Deadline: None
 
