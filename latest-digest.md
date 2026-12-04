@@ -1,5 +1,102 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-02T21:55:14.028054+00:00
+Generated: 2026-12-04T01:22:09.327364+00:00
+
+## Strategy 2030 Delivery Partners Framework
+- Source: UK Find a Tender
+- Buyer: THE ROYAL ACADEMY OF ENGINEERING
+- Deadline: 2027-01-15T23:59:00Z
+- Estimated value: 450000 GBP
+
+## Fleet Management System
+- Source: UK Find a Tender
+- Buyer: The Council of the Borough of Kirklees
+- Deadline: None
+
+## Microsoft 365 Multi-Tenant Configuration Platform
+- Source: UK Find a Tender
+- Buyer: Borough of Telford & Wrekin
+- Deadline: 2026-12-18T12:00:00+00:00
+- Estimated value: 30000 GBP
+
+## National Screening Services
+- Source: UK Find a Tender
+- Buyer: The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)
+- Deadline: 2027-01-05T17:00:00Z
+- Estimated value: 88300000 GBP
+
+## Out-of-hours call handling service
+- Source: UK Find a Tender
+- Buyer: ABBEYFIELD SOCIETY (THE)
+- Deadline: None
+
+## Finance Management System
+- Source: UK Find a Tender
+- Buyer: Orwell Housing Association Ltd
+- Deadline: 2027-03-03T16:00:00Z
+
+## ID 6539628 Invest Northern Ireland Customer Relation Management (CRM) System
+- Source: UK Find a Tender
+- Buyer: Invest Northern Ireland
+- Deadline: 2027-01-18T15:00:00+00:00
+- Estimated value: 19000000 GBP
+
+## Design, host, operate and support a managed services platform for the delivery and administration of seatbelt and bicycle offence courses.
+- Source: UK Find a Tender
+- Buyer: UKROED LIMITED
+- Deadline: None
+- Estimated value: 450000 GBP
+
+## Preliminary Market Engagement: Ambient Voice Technology (AVT)
+- Source: UK Find a Tender
+- Buyer: NHS England
+- Deadline: None
+
+## UKSAC26_0004 NSpOC MSH UK2 Notice
+- Source: UK Find a Tender
+- Buyer: Department for Business, Innovation, Science & Trade
+- Deadline: None
+- Estimated value: 2284300 GBP
+
+## Industry and Consumer Intelligence Services
+- Source: UK Find a Tender
+- Buyer: HM Revenue & Customs
+- Deadline: None
+
+## IT SUPPORT SERVICE TO THE NORTH LONDON CORONER'S JURISDICTION
+- Source: UK Find a Tender
+- Buyer: London Borough of Haringey
+- Deadline: 2027-01-11T23:59:00Z
+- Estimated value: 250000 GBP
+
+## IT SUPPORT SERVICE TO THE NORTH LONDON CORONER'S JURISDICTION
+- Source: UK Find a Tender
+- Buyer: London Borough of Haringey
+- Deadline: 2027-01-11T23:59:00Z
+- Estimated value: 250000 GBP
+
+## IT SUPPORT SERVICE TO THE NORTH LONDON CORONER'S JURISDICTION
+- Source: UK Find a Tender
+- Buyer: London Borough of Haringey
+- Deadline: 2027-01-11T23:59:00Z
+- Estimated value: 250000 GBP
+
+## IT SUPPORT SERVICE TO THE NORTH LONDON CORONER'S JURISDICTION
+- Source: UK Find a Tender
+- Buyer: London Borough of Haringey
+- Deadline: 2027-01-11T23:59:00Z
+- Estimated value: 250000 GBP
+
+## Case Strategy App
+- Source: UK Find a Tender
+- Buyer: Crown Prosecution Service
+- Deadline: None
+- Estimated value: 1854630 GBP
+
+## Contract for the Design, Development, Migration, Hosting and Support for Visit County Durham's Destination Websites and Digital Platforms
+- Source: UK Find a Tender
+- Buyer: Durham County Council
+- Deadline: 2027-01-13T23:59:59Z
+- Estimated value: 120000 GBP
 
 ## IT SUPPORT SERVICE TO THE NORTH LONDON CORONER'S JURISDICTION
 - Source: UK Find a Tender
@@ -432,110 +529,4 @@ Generated: 2026-12-02T21:55:14.028054+00:00
 - Buyer: FCA
 - Deadline: None
 - Estimated value: 792371207.0 GBP
-
-## 589-NYC-RS Offsite Back-up (NYES)
-- Source: UK Find a Tender
-- Buyer: The North Yorkshire Council
-- Deadline: None
-- Estimated value: 180000 GBP
-
-## Healthy Lifestyle Digital Rewards Programme
-- Source: UK Find a Tender
-- Buyer: London Borough of Hounslow
-- Deadline: None
-- Estimated value: 180000 GBP
-
-## Managed Service Provider for IT Infrastructure
-- Source: UK Find a Tender
-- Buyer: NURSING AND MIDWIFERY COUNCIL
-- Deadline: 2027-04-27T23:59:59+01:00
-
-## LCC - Digital Technology Advice (IDTA)
-- Source: UK Find a Tender
-- Buyer: Lincolnshire County Council
-- Deadline: 2027-01-15T17:00:00Z
-- Estimated value: 291666.67 GBP
-
-## Serve Successor
-- Source: UK Find a Tender
-- Buyer: Ministry of Defence
-- Deadline: None
-
-## Student Engagement, Attendance, Support & Case Management
-- Source: UK Find a Tender
-- Buyer: Aston University
-- Deadline: None
-
-## Health and Safety Management Software Platform
-- Source: UK Find a Tender
-- Buyer: British Film Institute
-- Deadline: 2026-12-18T12:00:00+00:00
-
-## Cisco support and subscriptions
-- Source: UK Find a Tender
-- Buyer: Bracknell Forest Borough Council
-- Deadline: 2026-12-24T17:00:00+00:00
-- Estimated value: 119999.2 GBP
-
-## DEC Data Coherence, Delivery and Capability Services
-- Source: UK Find a Tender
-- Buyer: Home Office
-- Deadline: None
-- Estimated value: 8000000 GBP
-
-## Unpaid Carers Self Help Digital AI Platform
-- Source: UK Find a Tender
-- Buyer: Dorset Council
-- Deadline: None
-- Estimated value: 100000 GBP
-
-## H&S System
-- Source: UK Find a Tender
-- Buyer: The Community Housing Group Ltd
-- Deadline: None
-
-## Inventory Management System
-- Source: UK Find a Tender
-- Buyer: MHRA
-- Deadline: None
-
-## Estates Data Collection: Technical Quality Management
-- Source: UK Find a Tender
-- Buyer: Department for Education
-- Deadline: None
-- Estimated value: 7000000.0 GBP
-
-## Estates Data Collection: IT
-- Source: UK Find a Tender
-- Buyer: Department for Education
-- Deadline: None
-- Estimated value: 5000000.0 GBP
-
-## Provision of Digital Skills for Technology
-- Source: UK Find a Tender
-- Buyer: Department for Business & Trade
-- Deadline: None
-- Estimated value: 15000000 GBP
-
-## Cambridgeshire on-street Public Access Wi-Fi overlay solution
-- Source: UK Find a Tender
-- Buyer: Cambridgeshire County Council
-- Deadline: None
-
-## IT Asset Disposal Services
-- Source: UK Find a Tender
-- Buyer: Met Office
-- Deadline: None
-
-## Be a Councillor (BaC) partner programme
-- Source: UK Find a Tender
-- Buyer: Improvement and Development Agency for Local Government (IDeA)
-- Deadline: 2026-12-11T12:00:00Z
-- Estimated value: 57000.0 GBP
-
-## Provision of a Cloud Financial Management (FinOps), Artificial Intelligence (AI) Cost Management and Optimisation Platform
-- Source: UK Find a Tender
-- Buyer: Digital Health & Care Wales
-- Deadline: None
-- Estimated value: 200000.0 GBP
 
