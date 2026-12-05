@@ -1,5 +1,81 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-04T01:22:09.327364+00:00
+Generated: 2026-12-05T08:15:38.706669+00:00
+
+## Treasury Management System
+- Source: UK Find a Tender
+- Buyer: Eastlight Community Homes
+- Deadline: None
+- Estimated value: 210000.0 GBP
+
+## GB: Project Management System
+- Source: UK Find a Tender
+- Buyer: UK Centre for Ecology & Hydrology
+- Deadline: None
+- Estimated value: 3000000.0 GBP
+
+## Lease Intelligence and Obligations Mapping Exercise
+- Source: UK Find a Tender
+- Buyer: Castles & Coasts Housing Association Limited
+- Deadline: None
+
+## Treasury Management System
+- Source: UK Find a Tender
+- Buyer: Eastlight Community Homes
+- Deadline: None
+- Estimated value: 210000.0 GBP
+
+## Integrated Systems
+- Source: UK Find a Tender
+- Buyer: London Borough of Hounslow
+- Deadline: None
+- Estimated value: 187000.0 GBP
+
+## Careers Management and Employability Platform
+- Source: UK Find a Tender
+- Buyer: York St John University
+- Deadline: 2027-01-15T12:00:00+00:00
+
+## Unified Customer Contact and Force Control Room Solution
+- Source: UK Find a Tender
+- Buyer: York and North Yorkshire Combined Authority
+- Deadline: 2027-01-15T11:00:00Z
+- Estimated value: 15000000 GBP
+
+## Community Impact Fund - Programme Management Office
+- Source: UK Find a Tender
+- Buyer: North East Combined Authority
+- Deadline: 2026-12-29T14:00:00Z
+- Estimated value: 680000 GBP
+
+## SSSI Tenure Identification and Mapping for 2026 Surveys
+- Source: UK Find a Tender
+- Buyer: Natural England
+- Deadline: 2026-12-15T09:00:00Z
+- Estimated value: 40000 GBP
+
+## Great British Railways Online Retail Procurement
+- Source: UK Find a Tender
+- Buyer: DFT OPERATOR LIMITED
+- Deadline: None
+- Estimated value: 670000000.0 GBP
+
+## Home Office Subject Access Request Unit (SARU) Redesign Project: End-to-End Information Rights Case Management Platform and Managed Service
+- Source: UK Find a Tender
+- Buyer: Home Office
+- Deadline: None
+- Estimated value: 4388800 GBP
+
+## Research Excellence Framework (REF) 2029 - Research Output Data Services
+- Source: UK Find a Tender
+- Buyer: UK Research and Innovation
+- Deadline: 2027-01-22T11:00:00Z
+- Estimated value: 300000 GBP
+
+## SIEM Solution
+- Source: UK Find a Tender
+- Buyer: University of Exeter
+- Deadline: None
+- Estimated value: 1000000 GBP
 
 ## Strategy 2030 Delivery Partners Framework
 - Source: UK Find a Tender
@@ -427,106 +503,4 @@ Generated: 2026-12-04T01:22:09.327364+00:00
 - Buyer: British Council
 - Deadline: 2027-01-18T12:00:00Z
 - Estimated value: 450000.0 GBP
-
-## Rostering & Fatigue Management IT Tool
-- Source: UK Find a Tender
-- Buyer: Transport for London
-- Deadline: None
-- Estimated value: 800000 GBP
-
-## PRJ-1401 Microsoft Unified Support
-- Source: UK Find a Tender
-- Buyer: Digital Health and Care Wales
-- Deadline: None
-- Estimated value: 5000000.0 GBP
-
-## Preliminary Market Engagement - Estates and Facilities Professional Services
-- Source: UK Find a Tender
-- Buyer: Crescent Purchasing Consortium Limited
-- Deadline: None
-
-## Digital development partner and content management system platform implementation
-- Source: UK Find a Tender
-- Buyer: THE UNITED KINGDOM SPORTS COUNCIL
-- Deadline: 2026-12-11T15:00:00Z
-- Estimated value: 258333 GBP
-
-## Customer Mobile Application
-- Source: UK Find a Tender
-- Buyer: Great Places Housing Group Limited
-- Deadline: None
-
-## Building Management System (BMS)
-- Source: UK Find a Tender
-- Buyer: SOMERSET NHS FOUNDATION TRUST
-- Deadline: 2026-12-21T10:00:00Z
-- Estimated value: 1200000 GBP
-
-## Surrey Spatial Development Strategy (SDS) Digital Platform
-- Source: UK Find a Tender
-- Buyer: Surrey County Council
-- Deadline: None
-
-## PL26/122 - LCC - IDTA
-- Source: UK Find a Tender
-- Buyer: Lincolnshire County Council
-- Deadline: 2027-01-15T17:00:00Z
-
-## PL26/122 - LCC - IDTA
-- Source: UK Find a Tender
-- Buyer: Lincolnshire County Council
-- Deadline: 2027-01-15T17:00:00Z
-
-## Income Management System for Bus Franchising (UK2 Notice)
-- Source: UK Find a Tender
-- Buyer: West Midlands Combined Authority
-- Deadline: None
-
-## Public Sector Broadband Aggregation (PSBA) 3
-- Source: UK Find a Tender
-- Buyer: Llywodraeth Cymru / Welsh Government
-- Deadline: None
-- Estimated value: 700000000 GBP
-
-## Provision of a solution for understanding passenger demand using data and analytics
-- Source: UK Find a Tender
-- Buyer: NETWORK RAIL INFRASTRUCTURE LIMITED
-- Deadline: 2027-01-04T23:59:00+00:00
-- Estimated value: 8250000 GBP
-
-## Integrated Care Management, Staff/Resource Rostering and Call Management Solution
-- Source: UK Find a Tender
-- Buyer: Denbighshire County Council
-- Deadline: None
-- Estimated value: 1.0 GBP
-
-## Rostering & Fatigue Management IT Tool
-- Source: UK Find a Tender
-- Buyer: Transport for London
-- Deadline: None
-- Estimated value: 800000 GBP
-
-## Digital Capability Framework
-- Source: UK Find a Tender
-- Buyer: FCA
-- Deadline: None
-- Estimated value: 647371207.05 GBP
-
-## Sterile Services: Track and Trace Software | 7556/27
-- Source: UK Find a Tender
-- Buyer: Guy's and St Thomas' NHS Foundation Trust
-- Deadline: 2027-01-06T12:00:00Z
-- Estimated value: 700000.0 GBP
-
-## Smarter Digital Access Programme
-- Source: UK Find a Tender
-- Buyer: FCA
-- Deadline: None
-- Estimated value: 792371207.0 GBP
-
-## Smarter Digital Access Programme
-- Source: UK Find a Tender
-- Buyer: FCA
-- Deadline: None
-- Estimated value: 792371207.0 GBP
 
