@@ -1,5 +1,77 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-10T14:45:47.835049+00:00
+Generated: 2026-12-11T15:36:31.599465+00:00
+
+## SOFT MARKET TESTING  for  Multi-channel Payment Platform
+- Source: UK Find a Tender
+- Buyer: Stockport Metropolitan Borough Council
+- Deadline: None
+
+## National Non-Domestic Rates (NNDR) Service
+- Source: UK Find a Tender
+- Buyer: London Borough of Brent
+- Deadline: 2027-01-15T12:00:00+00:00
+- Estimated value: 3670000.0 GBP
+
+## Intelligent Data Discovery and Investigation Platform (26-050)
+- Source: UK Find a Tender
+- Buyer: Gambling Commission
+- Deadline: None
+- Estimated value: 1.0 GBP
+
+## eSourcing Solution
+- Source: UK Find a Tender
+- Buyer: Corporate Officer of the House of Commons
+- Deadline: None
+
+## Managed Data Centre Hosting, Hardware Support and Infrastructure Relocation
+- Source: UK Find a Tender
+- Buyer: ARCHWAY LEARNING TRUST
+- Deadline: None
+
+## Provision of an Identity, Access and Governance Solution and Implementation
+- Source: UK Find a Tender
+- Buyer: Sheffield Hallam University
+- Deadline: None
+
+## RBGKEW844-035  Electronic Key Management System for Royal Botanic Gardens Kew and Wakehurst
+- Source: UK Find a Tender
+- Buyer: Board of Trustees of the Royal Botanic Gardens Kew
+- Deadline: 2027-01-13T17:00:00+00:00
+- Estimated value: 316000.0 GBP
+
+## Boston College: Provision of a Financial Management System
+- Source: UK Find a Tender
+- Buyer: Boston College
+- Deadline: 2027-01-08T12:00:00+00:00
+
+## PRJ_31300 - WCC Heat Network Software
+- Source: UK Find a Tender
+- Buyer: Westminster City Council
+- Deadline: 2027-01-15T17:00:00+00:00
+- Estimated value: 300000 GBP
+
+## IT Services Lease Management Software
+- Source: UK Find a Tender
+- Buyer: South Lanarkshire Council
+- Deadline: None
+- Estimated value: 170000 GBP
+
+## Oracle Legacy Systems Upgrade
+- Source: UK Find a Tender
+- Buyer: Ministry of Justice
+- Deadline: None
+- Estimated value: 10000000 GBP
+
+## Food Crime Screening, Food Authenticity Testing and Supply Chain Risk Identification Solutions
+- Source: UK Find a Tender
+- Buyer: Food Standards Agency
+- Deadline: None
+- Estimated value: 60000.0 GBP
+
+## Tech Debt Delivery Service
+- Source: UK Find a Tender
+- Buyer: Department for Work & Pensions
+- Deadline: None
 
 ## Provision of an Identity, Access and Governance Solution and Implementation
 - Source: UK Find a Tender
@@ -321,121 +393,4 @@ Generated: 2026-12-10T14:45:47.835049+00:00
 - Source: UK Find a Tender
 - Buyer: Greater Manchester Combined Authority
 - Deadline: None
-
-## Provision of a Leisure Management System
-- Source: UK Find a Tender
-- Buyer: Exeter City Council
-- Deadline: None
-
-## Public Access Session Management
-- Source: UK Find a Tender
-- Buyer: The Council of the Borough of Kirklees
-- Deadline: None
-- Estimated value: 25000.0 GBP
-
-## Public Access Session Management
-- Source: UK Find a Tender
-- Buyer: The Council of the Borough of Kirklees
-- Deadline: None
-- Estimated value: 25000.0 GBP
-
-## HCC - 11/26 - The Provision of a Consultancy Framework for Hertfordshire Futures
-- Source: UK Find a Tender
-- Buyer: Hertfordshire County Council
-- Deadline: 2027-01-29T12:00:00+00:00
-- Estimated value: 1000000.0 GBP
-
-## Preliminary Market Engagement – Digital Delivery Partners (DOS7 Lot 2) GOV.UK Portfolio, One Login & Credentials
-- Source: UK Find a Tender
-- Buyer: Department for Digital, Culture, Media and Sport
-- Deadline: None
-- Estimated value: 350000000 GBP
-
-## 26076 Street Works Co-Ordination and TMC Network Monitoring Platform
-- Source: UK Find a Tender
-- Buyer: Cambridgeshire County Council
-- Deadline: 2026-12-18T12:00:00+00:00
-- Estimated value: 400000 GBP
-
-## UK2 - Preliminary market engagement notice for DfE Digital Delivery and Funding Improvement Services
-- Source: UK Find a Tender
-- Buyer: Department for Education
-- Deadline: None
-- Estimated value: 45833333 GBP
-
-## GB: Project Management System
-- Source: UK Find a Tender
-- Buyer: UK Centre for Ecology & Hydrology
-- Deadline: None
-- Estimated value: 3000000.0 GBP
-
-## TRCD3068 ATE Schools Pilot Programme
-- Source: UK Find a Tender
-- Buyer: Department for Transport
-- Deadline: None
-- Estimated value: 175000 GBP
-
-## Provision of Clinical Coding Encoder and Audit Software
-- Source: UK Find a Tender
-- Buyer: Somerset NHS Foundation Trust
-- Deadline: 2027-01-08T12:00:00Z
-- Estimated value: 2000000.0 GBP
-
-## Treasury Management System
-- Source: UK Find a Tender
-- Buyer: Eastlight Community Homes
-- Deadline: None
-- Estimated value: 210000.0 GBP
-
-## GB: Project Management System
-- Source: UK Find a Tender
-- Buyer: UK Centre for Ecology & Hydrology
-- Deadline: None
-- Estimated value: 3000000.0 GBP
-
-## Lease Intelligence and Obligations Mapping Exercise
-- Source: UK Find a Tender
-- Buyer: Castles & Coasts Housing Association Limited
-- Deadline: None
-
-## Treasury Management System
-- Source: UK Find a Tender
-- Buyer: Eastlight Community Homes
-- Deadline: None
-- Estimated value: 210000.0 GBP
-
-## Integrated Systems
-- Source: UK Find a Tender
-- Buyer: London Borough of Hounslow
-- Deadline: None
-- Estimated value: 187000.0 GBP
-
-## Careers Management and Employability Platform
-- Source: UK Find a Tender
-- Buyer: York St John University
-- Deadline: 2027-01-15T12:00:00+00:00
-
-## Unified Customer Contact and Force Control Room Solution
-- Source: UK Find a Tender
-- Buyer: York and North Yorkshire Combined Authority
-- Deadline: 2027-01-15T11:00:00Z
-- Estimated value: 15000000 GBP
-
-## Community Impact Fund - Programme Management Office
-- Source: UK Find a Tender
-- Buyer: North East Combined Authority
-- Deadline: 2026-12-29T14:00:00Z
-- Estimated value: 680000 GBP
-
-## SSSI Tenure Identification and Mapping for 2026 Surveys
-- Source: UK Find a Tender
-- Buyer: Natural England
-- Deadline: 2026-12-15T09:00:00Z
-- Estimated value: 40000 GBP
-
-## Great British Railways Online Retail Procurement
-- Source: UK Find a Tender
-- Buyer: DFT OPERATOR LIMITED
-- Deadline: None
-- Estimated value: 670000000.0 GBP
 
