@@ -1,5 +1,22 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-11T15:36:31.599465+00:00
+Generated: 2026-12-12T14:59:58.990003+00:00
+
+## Fleet Management System
+- Source: UK Find a Tender
+- Buyer: Wrexham County Borough Council
+- Deadline: 2027-01-15T12:00:00+00:00
+- Estimated value: 300000.0 GBP
+
+## Payment Solutions (Direct Debit Management) Tender
+- Source: UK Find a Tender
+- Buyer: SEVERN TRENT WATER LIMITED
+- Deadline: 2027-02-12T12:00:00Z
+- Estimated value: 1300000 GBP
+
+## Future NHS Federated Data Platform - Market Engagement
+- Source: UK Find a Tender
+- Buyer: NHS England
+- Deadline: None
 
 ## SOFT MARKET TESTING  for  Multi-channel Payment Platform
 - Source: UK Find a Tender
@@ -369,28 +386,5 @@ Generated: 2026-12-11T15:36:31.599465+00:00
 ## CCHA 0330- Housing Management Systems or integrated Customer Relationship Management solutions​
 - Source: UK Find a Tender
 - Buyer: Castles & Coasts Housing Association Limited
-- Deadline: None
-
-## The Provision of a Computer Aided Facilities Management System
-- Source: UK Find a Tender
-- Buyer: Sheffield Teaching Hospitals NHS Foundation Trust
-- Deadline: 2027-01-15T12:00:00Z
-- Estimated value: 490000.0 GBP
-
-## Enterprise Search
-- Source: UK Find a Tender
-- Buyer: Mayor's Office for Policing and Crime
-- Deadline: None
-- Estimated value: 5000000 GBP
-
-## Implementing and Testing a Single Unique Identifier for Children within school MIS – Alpha
-- Source: UK Find a Tender
-- Buyer: Department for Education
-- Deadline: 2027-01-12T16:30:00+00:00
-- Estimated value: 300000 GBP
-
-## GMCA 2196 - Enterprise Backup Solution (Rubrik Solution)
-- Source: UK Find a Tender
-- Buyer: Greater Manchester Combined Authority
 - Deadline: None
 
