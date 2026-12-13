@@ -1,5 +1,10 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-12T14:59:58.990003+00:00
+Generated: 2026-12-13T13:45:05.353192+00:00
+
+## VMC Fleet Management Software and Services
+- Source: UK Find a Tender
+- Buyer: Oxfordshire County Council
+- Deadline: None
 
 ## Fleet Management System
 - Source: UK Find a Tender
