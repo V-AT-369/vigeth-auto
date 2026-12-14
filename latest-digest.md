@@ -1,5 +1,49 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-13T13:45:05.353192+00:00
+Generated: 2026-12-14T14:44:38.911496+00:00
+
+## HS2 Partnering Programme
+- Source: UK Find a Tender
+- Buyer: High Speed Two (HS2) Limited
+- Deadline: None
+
+## Case Strategy App
+- Source: UK Find a Tender
+- Buyer: Crown Prosecution Service
+- Deadline: None
+- Estimated value: 1854630 GBP
+
+## National Non-Domestic Rates (NNDR) Service
+- Source: UK Find a Tender
+- Buyer: London Borough of Brent
+- Deadline: 2027-01-15T12:00:00+00:00
+- Estimated value: 3670000.0 GBP
+
+## Shared e-Procurement platform and finance system integration
+- Source: UK Find a Tender
+- Buyer: Dorset County Hospital NHS Foundation Trust
+- Deadline: None
+
+## UK Defence Sovereign AI Model Competition
+- Source: UK Find a Tender
+- Buyer: Ministry of Defence
+- Deadline: None
+
+## Governance, Risk and Compliance
+- Source: UK Find a Tender
+- Buyer: THAMES WATER UTILITIES LIMITED
+- Deadline: None
+
+## CPU 8072 Fire, Notional and Nominal Doors Condition Inspection
+- Source: UK Find a Tender
+- Buyer: Nottingham City Council
+- Deadline: None
+- Estimated value: 2200000 GBP
+
+## UKSAC26_0004 NSpOC MSH UK2 Notice
+- Source: UK Find a Tender
+- Buyer: Department for Business, Innovation, Science & Trade
+- Deadline: None
+- Estimated value: 2284300 GBP
 
 ## VMC Fleet Management Software and Services
 - Source: UK Find a Tender
@@ -315,81 +359,4 @@ Generated: 2026-12-13T13:45:05.353192+00:00
 - Buyer: THE UNITED KINGDOM SPORTS COUNCIL
 - Deadline: 2026-12-16T15:00:00Z
 - Estimated value: 258333 GBP
-
-## Webinar and Video Hosting Platform
-- Source: UK Find a Tender
-- Buyer: FCA
-- Deadline: 2026-12-22T12:00:00Z
-- Estimated value: 120000.0 GBP
-
-## Broadcasting Equipment and Integration Services
-- Source: UK Find a Tender
-- Buyer: North Western Universities Purchasing Consortium
-- Deadline: None
-- Estimated value: 18000000 GBP
-
-## C1166 - Professional Services Framework
-- Source: UK Find a Tender
-- Buyer: NORTHERN IRELAND WATER LIMITED
-- Deadline: None
-
-## Application Management Services for the Radiological Response and Emergency Management System (RREMS)
-- Source: UK Find a Tender
-- Buyer: Department for Energy Security & Net Zero
-- Deadline: None
-- Estimated value: 27700000 GBP
-
-## Application Management Services for the Radiological Response and Emergency Management System (RREMS)
-- Source: UK Find a Tender
-- Buyer: Department for Energy Security & Net Zero
-- Deadline: None
-- Estimated value: 27700000 GBP
-
-## Application Management Services for the Radiological Response and Emergency Management System (RREMS)
-- Source: UK Find a Tender
-- Buyer: Department for Energy Security & Net Zero
-- Deadline: None
-- Estimated value: 27700000 GBP
-
-## Housing Management Systems or integrated Customer Relationship Management solutions​
-- Source: UK Find a Tender
-- Buyer: Castles & Coasts Housing Association Limited
-- Deadline: None
-
-## SUMIT Project - Provision of Digital Products
-- Source: UK Find a Tender
-- Buyer: University of Strathclyde
-- Deadline: None
-
-## Broadcasting Equipment and Integration Services
-- Source: UK Find a Tender
-- Buyer: North Western Universities Purchasing Consortium
-- Deadline: None
-
-## Home Office Subject Access Request Unit (SARU) Redesign Project: End-to-End Information Rights Case Management Platform and Managed Service
-- Source: UK Find a Tender
-- Buyer: Home Office
-- Deadline: None
-- Estimated value: 4388800 GBP
-
-## Provision of Computer Aided Facility Management (CAFM) System Stage 1
-- Source: UK Find a Tender
-- Buyer: Westcountry Schools Trust
-- Deadline: 2027-03-05T12:00:00+00:00
-- Estimated value: 450000 GBP
-
-## Electronic Data Management (EDM) Solution
-- Source: UK Find a Tender
-- Buyer: Great Ormond Street Hospital for Children NHS Foundation Trust
-- Deadline: None
-
-## Electronic Data Management (EDM) Solution
-- Source: UK Find a Tender
-- Buyer: Great Ormond Street Hospital for Children NHS Foundation Trust
-- Deadline: None
-
-## CCHA 0330- Housing Management Systems or integrated Customer Relationship Management solutions​
-- Source: UK Find a Tender
-- Buyer: Castles & Coasts Housing Association Limited
-- Deadline: None
 
