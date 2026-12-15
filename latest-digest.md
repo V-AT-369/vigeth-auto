@@ -1,5 +1,89 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-14T14:44:38.911496+00:00
+Generated: 2026-12-15T19:46:46.553520+00:00
+
+## Network and Data Cabling Framework
+- Source: UK Find a Tender
+- Buyer: Norfolk County Council
+- Deadline: None
+- Estimated value: 1200000 GBP
+
+## Supply, Installation and Support of Franchised Fleet Technology
+- Source: UK Find a Tender
+- Buyer: South Yorkshire Mayoral Combined Authority
+- Deadline: 2027-01-26T12:00:00Z
+- Estimated value: 51000000 GBP
+
+## Network and Data Cabling Framework
+- Source: UK Find a Tender
+- Buyer: Norfolk County Council
+- Deadline: None
+- Estimated value: 1200000 GBP
+
+## BAF26042 - Website Development & Managed Support Service
+- Source: UK Find a Tender
+- Buyer: Bron Afon Community Housing
+- Deadline: 2027-01-15T12:00:00+00:00
+- Estimated value: 50000.0 GBP
+
+## Shared e-Procurement platform and finance system integration
+- Source: UK Find a Tender
+- Buyer: Dorset County Hospital NHS Foundation Trust
+- Deadline: None
+
+## Leisure Management & Booking System
+- Source: UK Find a Tender
+- Buyer: Clackmannanshire Council
+- Deadline: 2027-01-14T12:00:00Z
+
+## School Data Reporting and Connectivity
+- Source: UK Find a Tender
+- Buyer: East Sussex County Council
+- Deadline: None
+
+## BAF26042 - Website Development & Managed Support Service
+- Source: UK Find a Tender
+- Buyer: Bron Afon Community Housing
+- Deadline: 2027-01-15T12:00:00+00:00
+- Estimated value: 50000.0 GBP
+
+## UKRI-6420 Earth Observation Data Hub & Evolution
+- Source: UK Find a Tender
+- Buyer: UK Research & Innovation (UKRI)
+- Deadline: 2027-02-02T14:00:00Z
+- Estimated value: 3666666.67 GBP
+
+## NOE CPC Total Technology Solutions II
+- Source: UK Find a Tender
+- Buyer: Leeds and York Partnership NHS Foundation Trust, trading as North of England NHS Commercial Procurement Collaborative ("NOE CPC")
+- Deadline: 2027-02-01T12:00:00Z
+- Estimated value: 2200000000.0 GBP
+
+## LLDC Project Portfolio Reporting System software
+- Source: UK Find a Tender
+- Buyer: London Legacy Development Corporation
+- Deadline: None
+
+## Remote Electronic Monitoring - Fisheries - pot based fishing effort
+- Source: UK Find a Tender
+- Buyer: NATURAL ENGLAND
+- Deadline: None
+- Estimated value: 200000.0 GBP
+
+## Oracle Legacy Systems Upgrade
+- Source: UK Find a Tender
+- Buyer: Ministry of Justice
+- Deadline: None
+- Estimated value: 10000000 GBP
+
+## TC158 - Adult Care Management Reablement System
+- Source: UK Find a Tender
+- Buyer: Bolton Metropolitan Borough Council
+- Deadline: 2027-01-25T12:00:00Z
+
+## Renewal of Cisco telephony system licences, maintenance, and support + Contact Centre.
+- Source: UK Find a Tender
+- Buyer: Sheffield Hallam University
+- Deadline: None
 
 ## HS2 Partnering Programme
 - Source: UK Find a Tender
@@ -231,132 +315,5 @@ Generated: 2026-12-14T14:44:38.911496+00:00
 - Source: UK Find a Tender
 - Buyer: THE UNITED KINGDOM SPORTS COUNCIL
 - Deadline: 2026-12-17T15:00:00Z
-- Estimated value: 258333 GBP
-
-## 5232.JR.26 - Inline Particle Size Characterization System
-- Source: UK Find a Tender
-- Buyer: The University of Sheffield
-- Deadline: 2026-12-21T23:59:59+00:00
-- Estimated value: 100000.0 GBP
-
-## Electronic Care Planning System
-- Source: UK Find a Tender
-- Buyer: SANCTUARY HOUSING ASSOCIATION
-- Deadline: 2027-01-20T12:00:00Z
-
-## Electronic Point of Sale (EPOS)
-- Source: UK Find a Tender
-- Buyer: Cardiff and Vale University Health Board
-- Deadline: 2027-01-08T12:00:00+00:00
-- Estimated value: 125000.0 GBP
-
-## Digital development partner and content management system platform implementation
-- Source: UK Find a Tender
-- Buyer: THE UNITED KINGDOM SPORTS COUNCIL
-- Deadline: 2026-12-16T15:00:00Z
-- Estimated value: 258333 GBP
-
-## Waste back-office and In-Cab Solution for Denbighshire County Council
-- Source: UK Find a Tender
-- Buyer: Denbighshire County Council
-- Deadline: 2027-01-20T12:00:00+00:00
-- Estimated value: 1.0 GBP
-
-## Logistics and Support (L&S) Tower Service Integrator (TSvI)
-- Source: UK Find a Tender
-- Buyer: Ministry of Defence
-- Deadline: None
-- Estimated value: 40000000 GBP
-
-## Ambient Voice Technology
-- Source: UK Find a Tender
-- Buyer: Leeds Teaching Hospitals NHS Trust
-- Deadline: None
-- Estimated value: 397500.0 GBP
-
-## Web Archiving Service
-- Source: UK Find a Tender
-- Buyer: National Records of Scotland
-- Deadline: None
-- Estimated value: 500000 GBP
-
-## Provision of a White Label Jobs Board Solution for WMjobs.co.uk (W198)
-- Source: UK Find a Tender
-- Buyer: West Midlands Employers
-- Deadline: 2026-12-21T12:00:00+00:00
-
-## Mapinfo Licences (2026-2029)
-- Source: UK Find a Tender
-- Buyer: The Mayor's Office for Policing and Crime
-- Deadline: None
-
-## Provision, Implementation and Support of a Financial Management System and Associated Services
-- Source: UK Find a Tender
-- Buyer: Northern Ireland Assembly Commission
-- Deadline: 2027-02-05T15:00:00Z
-- Estimated value: 1100000.0 GBP
-
-## Microsoft 365 Multi-Tenant Configuration Platform
-- Source: UK Find a Tender
-- Buyer: Borough of Telford & Wrekin
-- Deadline: 2026-12-18T12:00:00+00:00
-- Estimated value: 30000 GBP
-
-## Internet Connectivity and Associated Firewalls
-- Source: UK Find a Tender
-- Buyer: Braintree District Council
-- Deadline: None
-- Estimated value: 150000 GBP
-
-## Digital Capability Framework
-- Source: UK Find a Tender
-- Buyer: FCA
-- Deadline: None
-- Estimated value: 647371207.05 GBP
-
-## Digital Tail End Spend Solution
-- Source: UK Find a Tender
-- Buyer: NHS Wales Shared Services Partnership-Procurement Services (hosted by Velindre University NHS Trust)
-- Deadline: None
-
-## Provision, Implementation and Support of a Financial Management System and Associated Services
-- Source: UK Find a Tender
-- Buyer: Northern Ireland Assembly Commission
-- Deadline: 2027-02-05T15:00:00+00:00
-- Estimated value: 1100000.0 GBP
-
-## Pride in Place Programme -Community Engagement, Survey Support and Pride in Place Plan Development Services.
-- Source: UK Find a Tender
-- Buyer: Medway Council
-- Deadline: 2026-12-17T17:00:00+00:00
-- Estimated value: 70000.0 GBP
-
-## Quality Management Framework
-- Source: UK Find a Tender
-- Buyer: NURSING AND MIDWIFERY COUNCIL
-- Deadline: None
-
-## Provision of RPA Licences
-- Source: UK Find a Tender
-- Buyer: STUDENT LOANS COMPANY
-- Deadline: None
-- Estimated value: 1900000 GBP
-
-## Preferred Reseller Agreement for Networking Hardware/Software
-- Source: UK Find a Tender
-- Buyer: NETWORK RAIL INFRASTRUCTURE LIMITED
-- Deadline: 2027-02-18T15:00:00+00:00
-- Estimated value: 97000000 GBP
-
-## Multi-Agency Community Safety Intelligence and Analytical Services
-- Source: UK Find a Tender
-- Buyer: North Northamptonshire Council
-- Deadline: 2027-01-08T23:59:59Z
-- Estimated value: 20833 GBP
-
-## Digital development partner and content management system platform implementation
-- Source: UK Find a Tender
-- Buyer: THE UNITED KINGDOM SPORTS COUNCIL
-- Deadline: 2026-12-16T15:00:00Z
 - Estimated value: 258333 GBP
 
