@@ -1,5 +1,27 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-15T19:46:46.553520+00:00
+Generated: 2026-12-16T11:53:23.789623+00:00
+
+## Digital Intelligence & Online Service Monitoring
+- Source: UK Find a Tender
+- Buyer: Ofcom
+- Deadline: None
+
+## PENTINE - Counter-CBRN Knowledge Management-RFI
+- Source: UK Find a Tender
+- Buyer: Defence Equipment and Support
+- Deadline: None
+- Estimated value: 30000000 GBP
+
+## Asset Management and Service Manager Solution
+- Source: UK Find a Tender
+- Buyer: West Yorkshire Combined Authority
+- Deadline: None
+- Estimated value: 1500000.0 GBP
+
+## Control Testing Laboratory Information Management
+- Source: UK Find a Tender
+- Buyer: MHRA
+- Deadline: None
 
 ## Network and Data Cabling Framework
 - Source: UK Find a Tender
@@ -244,76 +266,4 @@ Generated: 2026-12-15T19:46:46.553520+00:00
 - Buyer: Gambling Commission
 - Deadline: None
 - Estimated value: 1.0 GBP
-
-## FTS051 Research, Appraisal, Delivery and Support Framework - Lot 1 Support, Appraisal and Delivery
-- Source: UK Find a Tender
-- Buyer: Highlands and Islands Enterprise
-- Deadline: None
-
-## Provision of Radio Frequency Identification (RFID) Self-Service Systems for Libraries
-- Source: UK Find a Tender
-- Buyer: Caerphilly County Borough Council
-- Deadline: 2027-01-19T12:00:00+00:00
-- Estimated value: 100000.0 GBP
-
-## Research Excellence Framework (REF) 2029 - Research Output Data Services
-- Source: UK Find a Tender
-- Buyer: UK Research and Innovation
-- Deadline: 2027-01-22T11:00:00Z
-- Estimated value: 300000 GBP
-
-## Managed Service Contract Review
-- Source: UK Find a Tender
-- Buyer: Food Standards Agency
-- Deadline: None
-- Estimated value: 9000000.0 GBP
-
-## Managed Service Contract Review
-- Source: UK Find a Tender
-- Buyer: Food Standards Agency
-- Deadline: None
-- Estimated value: 9000000.0 GBP
-
-## Learning and Development 2
-- Source: UK Find a Tender
-- Buyer: Government Commercial Agency
-- Deadline: None
-- Estimated value: 4000000000 GBP
-
-## Professional Services and Development Framework
-- Source: UK Find a Tender
-- Buyer: Scape Procure Scotland Ltd
-- Deadline: None
-
-## FSCS586 Legal LLM AI Solution
-- Source: UK Find a Tender
-- Buyer: Financial Services Compensation Scheme
-- Deadline: 2027-01-19T12:00:00+00:00
-
-## E-archive Records Management Software (2026-2029)
-- Source: UK Find a Tender
-- Buyer: The Mayor's Office for Policing and Crime
-- Deadline: None
-
-## FSCS586 Legal LLM AI Solution
-- Source: UK Find a Tender
-- Buyer: Financial Services Compensation Scheme
-- Deadline: 2027-01-19T12:00:00+00:00
-
-## CPT_26_25 Market Data Subscription
-- Source: UK Find a Tender
-- Buyer: National Audit Office
-- Deadline: 2027-01-12T12:00:00+00:00
-- Estimated value: 697500.0 GBP
-
-## Electronic Care Planning System
-- Source: UK Find a Tender
-- Buyer: SANCTUARY HOUSING ASSOCIATION
-- Deadline: 2027-01-20T12:00:00Z
-
-## Digital development partner and content management system platform implementation
-- Source: UK Find a Tender
-- Buyer: THE UNITED KINGDOM SPORTS COUNCIL
-- Deadline: 2026-12-17T15:00:00Z
-- Estimated value: 258333 GBP
 
