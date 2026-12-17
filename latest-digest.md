@@ -1,5 +1,106 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-16T11:53:23.789623+00:00
+Generated: 2026-12-17T06:25:06.847455+00:00
+
+## Managed Service Provider for the IT Infrastructure
+- Source: UK Find a Tender
+- Buyer: NURSING AND MIDWIFERY COUNCIL
+- Deadline: None
+
+## Financial Planning and Analysis (FP&A) Solution
+- Source: UK Find a Tender
+- Buyer: National Oceanography Centre
+- Deadline: None
+
+## Pre market engagement Legal Case Management System
+- Source: UK Find a Tender
+- Buyer: London Borough of Croydon
+- Deadline: None
+
+## Provision of Consultancy Services for Phase 2 of the RiO Implementation Programme
+- Source: UK Find a Tender
+- Buyer: Swansea Bay University Health Board
+- Deadline: None
+
+## DATA GOVERNANCE SUPPORT
+- Source: UK Find a Tender
+- Buyer: Tyne and Wear Passenger Transport Executive T/A Nexus
+- Deadline: 2027-01-22T12:00:00Z
+- Estimated value: 200000.0 GBP
+
+## DHSC: Health Survey for England 2028-31
+- Source: UK Find a Tender
+- Buyer: Department of Health & Social Care
+- Deadline: 2027-02-17T12:00:00Z
+- Estimated value: 37200000.0 GBP
+
+## Professional Services
+- Source: UK Find a Tender
+- Buyer: Commercial Services Kent Ltd
+- Deadline: None
+
+## NEP Partner Framework
+- Source: UK Find a Tender
+- Buyer: Northumbria Healthcare NHS Foundation Trust
+- Deadline: 2027-02-15T12:00:00Z
+- Estimated value: 5000000.0 GBP
+
+## UK3 - Planned Procurement Notice
+- Source: UK Find a Tender
+- Buyer: Submarine Delivery Agency
+- Deadline: 2027-02-26T23:59:00+00:00
+- Estimated value: 1200000 GBP
+
+## Web Protection and Security Solution
+- Source: UK Find a Tender
+- Buyer: NHS Wales Shared Services Partnership-Procurement Services (hosted by Velindre University NHS Trust)
+- Deadline: None
+
+## TRCD3068 ATE Schools Pilot Programme
+- Source: UK Find a Tender
+- Buyer: Department for Transport
+- Deadline: None
+- Estimated value: 175000 GBP
+
+## Online Moderation Services and Technologies
+- Source: UK Find a Tender
+- Buyer: BBC (British Broadcasting Corporation)
+- Deadline: None
+
+## Online Moderation Services and Technologies
+- Source: UK Find a Tender
+- Buyer: BBC (British Broadcasting Corporation)
+- Deadline: None
+
+## Supply and Management of Microsoft 365 Charity Licences for St Basils
+- Source: UK Find a Tender
+- Buyer: ST BASILS
+- Deadline: 2027-01-04T15:00:00Z
+
+## SAP Cloud Enterprise Resource Planning (S/4 HANA inclusive of Enterprise Asset Management (EAM) and associated technology/applications) Implementation & Support Partner (ISP)
+- Source: UK Find a Tender
+- Buyer: Sellafield Limited
+- Deadline: None
+- Estimated value: 60000000.0 GBP
+
+## P1977 - Active H - Housing Management System
+- Source: UK Find a Tender
+- Buyer: Citizen Housing Group Ltd
+- Deadline: None
+
+## P1944 - CISCO ISE Licences and Professional Services
+- Source: UK Find a Tender
+- Buyer: Citizen Housing Group Ltd
+- Deadline: None
+
+## SPS-02319 Prisoner Records 2 (PR2) – Technical Change
+- Source: UK Find a Tender
+- Buyer: Scottish Prison Service
+- Deadline: None
+
+## Online Moderation Services and Technologies
+- Source: UK Find a Tender
+- Buyer: BBC (British Broadcasting Corporation)
+- Deadline: None
 
 ## Digital Intelligence & Online Service Monitoring
 - Source: UK Find a Tender
@@ -199,71 +300,4 @@ Generated: 2026-12-16T11:53:23.789623+00:00
 - Source: UK Find a Tender
 - Buyer: ARCHWAY LEARNING TRUST
 - Deadline: None
-
-## Provision of an Identity, Access and Governance Solution and Implementation
-- Source: UK Find a Tender
-- Buyer: Sheffield Hallam University
-- Deadline: None
-
-## RBGKEW844-035  Electronic Key Management System for Royal Botanic Gardens Kew and Wakehurst
-- Source: UK Find a Tender
-- Buyer: Board of Trustees of the Royal Botanic Gardens Kew
-- Deadline: 2027-01-13T17:00:00+00:00
-- Estimated value: 316000.0 GBP
-
-## Boston College: Provision of a Financial Management System
-- Source: UK Find a Tender
-- Buyer: Boston College
-- Deadline: 2027-01-08T12:00:00+00:00
-
-## PRJ_31300 - WCC Heat Network Software
-- Source: UK Find a Tender
-- Buyer: Westminster City Council
-- Deadline: 2027-01-15T17:00:00+00:00
-- Estimated value: 300000 GBP
-
-## IT Services Lease Management Software
-- Source: UK Find a Tender
-- Buyer: South Lanarkshire Council
-- Deadline: None
-- Estimated value: 170000 GBP
-
-## Oracle Legacy Systems Upgrade
-- Source: UK Find a Tender
-- Buyer: Ministry of Justice
-- Deadline: None
-- Estimated value: 10000000 GBP
-
-## Food Crime Screening, Food Authenticity Testing and Supply Chain Risk Identification Solutions
-- Source: UK Find a Tender
-- Buyer: Food Standards Agency
-- Deadline: None
-- Estimated value: 60000.0 GBP
-
-## Tech Debt Delivery Service
-- Source: UK Find a Tender
-- Buyer: Department for Work & Pensions
-- Deadline: None
-
-## Provision of an Identity, Access and Governance Solution and Implementation
-- Source: UK Find a Tender
-- Buyer: Sheffield Hallam University
-- Deadline: None
-
-## BFWML - Estates - CAFM System
-- Source: UK Find a Tender
-- Buyer: Atlas BFW Management Limited
-- Deadline: None
-- Estimated value: 150000.0 GBP
-
-## 2627-01-DTS-SAS-AB - Preliminary Market Consultation for the Procurement of a Resource Management System
-- Source: UK Find a Tender
-- Buyer: Sheffield Hallam University
-- Deadline: None
-
-## Intelligent Data Discovery and Investigation Platform (26-050)
-- Source: UK Find a Tender
-- Buyer: Gambling Commission
-- Deadline: None
-- Estimated value: 1.0 GBP
 
