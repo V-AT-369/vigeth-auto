@@ -1,5 +1,136 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-17T06:25:06.847455+00:00
+Generated: 2026-12-18T05:46:47.727704+00:00
+
+## AT1540 - Revenues and Benefits Case Management System
+- Source: UK Find a Tender
+- Buyer: Luton Council
+- Deadline: None
+- Estimated value: 1000000.0 GBP
+
+## Great British Railways Online Retail Procurement
+- Source: UK Find a Tender
+- Buyer: DFT OPERATOR LIMITED
+- Deadline: None
+- Estimated value: 670000000.0 GBP
+
+## Waste Services Framework IV
+- Source: UK Find a Tender
+- Buyer: Guy's and St Thomas' NHS Foundation Trust
+- Deadline: None
+- Estimated value: 14000000000.0 GBP
+
+## PP-10203 Pyramid Schools Trust ICT
+- Source: UK Find a Tender
+- Buyer: The Pyramid Schools Trust
+- Deadline: None
+- Estimated value: 1325000 GBP
+
+## Curriculum Management, Timetabling & Room Booking Solution
+- Source: UK Find a Tender
+- Buyer: Bournemouth University
+- Deadline: 2027-01-27T12:00:00Z
+
+## Technology Delivery Partner (TDP) for Payments Strategic Initiatives
+- Source: UK Find a Tender
+- Buyer: BANK OF ENGLAND
+- Deadline: None
+- Estimated value: 100000000 GBP
+
+## Digital Primary Care Open Framework
+- Source: UK Find a Tender
+- Buyer: NHS England
+- Deadline: None
+- Estimated value: 838749369.0 GBP
+
+## Debt Advice Quality Framework (DAQF) Accreditation Scheme 2027
+- Source: UK Find a Tender
+- Buyer: MONEY AND PENSIONS SERVICE
+- Deadline: None
+- Estimated value: 322083.33 GBP
+
+## Provision of Clinical Coding Encoder and Audit Software
+- Source: UK Find a Tender
+- Buyer: Somerset NHS Foundation Trust
+- Deadline: 2027-01-15T12:00:00Z
+- Estimated value: 2000000.0 GBP
+
+## 2135 - RTPI Cloud Hosted System (Multi-lot)
+- Source: UK Find a Tender
+- Buyer: Aberdeenshire Council
+- Deadline: 2027-01-29T14:00:00Z
+
+## API and Public and Private Investment Tracking Database
+- Source: UK Find a Tender
+- Buyer: CENTRE FOR PROCESS INNOVATION LIMITED
+- Deadline: 2027-01-20T23:59:59+00:00
+
+## Provision, Implementation and Support of a Financial Management System and Associated Services
+- Source: UK Find a Tender
+- Buyer: Northern Ireland Assembly Commission
+- Deadline: 2027-02-12T15:00:00Z
+- Estimated value: 1567669 GBP
+
+## Provision of Document Management Systems
+- Source: UK Find a Tender
+- Buyer: Hull City Council
+- Deadline: None
+
+## Supply and Management of Microsoft 365 Charity Licences for St Basils
+- Source: UK Find a Tender
+- Buyer: ST BASILS
+- Deadline: 2027-01-06T12:00:00Z
+
+## Asset Management and Service Manager Solution
+- Source: UK Find a Tender
+- Buyer: West Yorkshire Combined Authority
+- Deadline: None
+- Estimated value: 1500000.0 GBP
+
+## Identity Verification
+- Source: UK Find a Tender
+- Buyer: The Royal Mint
+- Deadline: None
+- Estimated value: 200000 GBP
+
+## Asset Management and Service Manager Solution
+- Source: UK Find a Tender
+- Buyer: West Yorkshire Combined Authority
+- Deadline: None
+- Estimated value: 1500000.0 GBP
+
+## UK3 - Planned procurement notice - Project SPAAR (Suite for Probing AI Adversarial Robustness)
+- Source: UK Find a Tender
+- Buyer: Ministry of Defence
+- Deadline: None
+- Estimated value: 900000 GBP
+
+## BLCCPR00015 - Video Analytics
+- Source: UK Find a Tender
+- Buyer: BlueLight Commercial Limited
+- Deadline: None
+
+## Enterprise Data Platform Work Packages (Development and Support)
+- Source: UK Find a Tender
+- Buyer: Midlands Partnership Foundation Trust
+- Deadline: None
+
+## Preferred Reseller Agreement for Networking Hardware/Software
+- Source: UK Find a Tender
+- Buyer: NETWORK RAIL INFRASTRUCTURE LIMITED
+- Deadline: 2027-02-18T15:00:00+00:00
+- Estimated value: 42000000 GBP
+
+## Student Loans Company Security Assurance Services Premarket Engagement
+- Source: UK Find a Tender
+- Buyer: Student Loans Company
+- Deadline: None
+- Estimated value: 1500000.0 GBP
+
+## Student Loans Company Security Assurance Services Premarket Engagement
+- Source: UK Find a Tender
+- Buyer: Student Loans Company
+- Deadline: None
+- Estimated value: 1500000.0 GBP
 
 ## Managed Service Provider for the IT Infrastructure
 - Source: UK Find a Tender
@@ -233,71 +364,5 @@ Generated: 2026-12-17T06:25:06.847455+00:00
 ## UK Defence Sovereign AI Model Competition
 - Source: UK Find a Tender
 - Buyer: Ministry of Defence
-- Deadline: None
-
-## Governance, Risk and Compliance
-- Source: UK Find a Tender
-- Buyer: THAMES WATER UTILITIES LIMITED
-- Deadline: None
-
-## CPU 8072 Fire, Notional and Nominal Doors Condition Inspection
-- Source: UK Find a Tender
-- Buyer: Nottingham City Council
-- Deadline: None
-- Estimated value: 2200000 GBP
-
-## UKSAC26_0004 NSpOC MSH UK2 Notice
-- Source: UK Find a Tender
-- Buyer: Department for Business, Innovation, Science & Trade
-- Deadline: None
-- Estimated value: 2284300 GBP
-
-## VMC Fleet Management Software and Services
-- Source: UK Find a Tender
-- Buyer: Oxfordshire County Council
-- Deadline: None
-
-## Fleet Management System
-- Source: UK Find a Tender
-- Buyer: Wrexham County Borough Council
-- Deadline: 2027-01-15T12:00:00+00:00
-- Estimated value: 300000.0 GBP
-
-## Payment Solutions (Direct Debit Management) Tender
-- Source: UK Find a Tender
-- Buyer: SEVERN TRENT WATER LIMITED
-- Deadline: 2027-02-12T12:00:00Z
-- Estimated value: 1300000 GBP
-
-## Future NHS Federated Data Platform - Market Engagement
-- Source: UK Find a Tender
-- Buyer: NHS England
-- Deadline: None
-
-## SOFT MARKET TESTING  for  Multi-channel Payment Platform
-- Source: UK Find a Tender
-- Buyer: Stockport Metropolitan Borough Council
-- Deadline: None
-
-## National Non-Domestic Rates (NNDR) Service
-- Source: UK Find a Tender
-- Buyer: London Borough of Brent
-- Deadline: 2027-01-15T12:00:00+00:00
-- Estimated value: 3670000.0 GBP
-
-## Intelligent Data Discovery and Investigation Platform (26-050)
-- Source: UK Find a Tender
-- Buyer: Gambling Commission
-- Deadline: None
-- Estimated value: 1.0 GBP
-
-## eSourcing Solution
-- Source: UK Find a Tender
-- Buyer: Corporate Officer of the House of Commons
-- Deadline: None
-
-## Managed Data Centre Hosting, Hardware Support and Infrastructure Relocation
-- Source: UK Find a Tender
-- Buyer: ARCHWAY LEARNING TRUST
 - Deadline: None
 
