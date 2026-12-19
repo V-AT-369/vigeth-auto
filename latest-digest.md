@@ -1,5 +1,129 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-18T05:46:47.727704+00:00
+Generated: 2026-12-19T05:37:35.735933+00:00
+
+## Financial Transactions Data
+- Source: UK Find a Tender
+- Buyer: Gambling Commission
+- Deadline: 2027-02-03T12:00:00+00:00
+- Estimated value: 579167.0 GBP
+
+## Strategic Technology Services Partner
+- Source: UK Find a Tender
+- Buyer: United Kingdom National Nuclear Laboratory
+- Deadline: 2027-01-25T10:00:00Z
+- Estimated value: 10000000.0 GBP
+
+## Integrated Screening Outcomes Surveillance Service (ISOSS): 2027
+- Source: UK Find a Tender
+- Buyer: NHS England
+- Deadline: 2027-01-22T12:00:00Z
+- Estimated value: 1403222.0 GBP
+
+## Managed ICT Service Partner
+- Source: UK Find a Tender
+- Buyer: The City of Edinburgh Council
+- Deadline: None
+
+## Oracle Legacy Systems Upgrade
+- Source: UK Find a Tender
+- Buyer: Ministry of Justice
+- Deadline: None
+- Estimated value: 10000000 GBP
+
+## Strategic Technology Services Partner
+- Source: UK Find a Tender
+- Buyer: United Kingdom National Nuclear Laboratory
+- Deadline: 2027-01-25T10:00:00+00:00
+- Estimated value: 10000000.0 GBP
+
+## Immigration and Asylum Biometric System (IABS) Market Engagement
+- Source: UK Find a Tender
+- Buyer: Home Office
+- Deadline: None
+- Estimated value: 134000000 GBP
+
+## DORS+ Managed Services and Hosting Procurement
+- Source: UK Find a Tender
+- Buyer: UKROED LIMITED
+- Deadline: 2027-02-19T12:00:00Z
+- Estimated value: 30000000 GBP
+
+## Managed ICT Service Partner
+- Source: UK Find a Tender
+- Buyer: The City of Edinburgh Council
+- Deadline: 2027-01-27T15:00:00Z
+
+## AI Triage and Care Navigation: NHS App Programme Procurement
+- Source: UK Find a Tender
+- Buyer: NHS Central East Integrated Care Board
+- Deadline: 2027-01-25T12:00:00Z
+- Estimated value: 400000.0 GBP
+
+## Renewal of Motorola KMF  refresh and Support
+- Source: UK Find a Tender
+- Buyer: The Police & Crime Commissioner for Sussex
+- Deadline: None
+
+## EHS Annual Software Licences
+- Source: UK Find a Tender
+- Buyer: Hull City Council
+- Deadline: None
+
+## Microsoft Fabric Implementation and Data Platform Transition Support
+- Source: UK Find a Tender
+- Buyer: CalMac Ferries Limited
+- Deadline: 2027-01-29T12:00:00Z
+- Estimated value: 1798000 GBP
+
+## Reablement at Home – Market Engagement Exercise 2026/27
+- Source: UK Find a Tender
+- Buyer: North Tyneside Borough Council
+- Deadline: None
+
+## New Treasury Management System
+- Source: UK Find a Tender
+- Buyer: THAMES WATER UTILITIES LIMITED
+- Deadline: None
+- Estimated value: 3000000 GBP
+
+## Transport Technology (Second Framework)
+- Source: UK Find a Tender
+- Buyer: Government Commercial Agency
+- Deadline: None
+- Estimated value: 3498000000 GBP
+
+## T207  Scada
+- Source: UK Find a Tender
+- Buyer: NI Water and its subsidiaries
+- Deadline: None
+- Estimated value: 8500000 GBP
+
+## Healthy Lifestyle Digital Rewards Programme
+- Source: UK Find a Tender
+- Buyer: London Borough of Hounslow
+- Deadline: 2027-01-25T13:00:00Z
+- Estimated value: 180000.0 GBP
+
+## EEP Data Pipeline and Dashboards
+- Source: UK Find a Tender
+- Buyer: YOUTH SPORT TRUST
+- Deadline: 2027-01-29T12:00:00Z
+
+## Managed ICT Service Partner
+- Source: UK Find a Tender
+- Buyer: The City of Edinburgh Council
+- Deadline: 2027-01-27T15:00:00Z
+
+## WH28 Exhibition AV Interactives Developer
+- Source: UK Find a Tender
+- Buyer: Natural History Museum
+- Deadline: None
+
+## Higher Education Operational and Financial Benchmarking Services Framework
+- Source: UK Find a Tender
+- Buyer: University of Exeter
+- Deadline: 2027-01-26T12:00:00+00:00
+- Estimated value: 12800000 GBP
 
 ## AT1540 - Revenues and Benefits Case Management System
 - Source: UK Find a Tender
@@ -292,77 +416,5 @@ Generated: 2026-12-18T05:46:47.727704+00:00
 ## School Data Reporting and Connectivity
 - Source: UK Find a Tender
 - Buyer: East Sussex County Council
-- Deadline: None
-
-## BAF26042 - Website Development & Managed Support Service
-- Source: UK Find a Tender
-- Buyer: Bron Afon Community Housing
-- Deadline: 2027-01-15T12:00:00+00:00
-- Estimated value: 50000.0 GBP
-
-## UKRI-6420 Earth Observation Data Hub & Evolution
-- Source: UK Find a Tender
-- Buyer: UK Research & Innovation (UKRI)
-- Deadline: 2027-02-02T14:00:00Z
-- Estimated value: 3666666.67 GBP
-
-## NOE CPC Total Technology Solutions II
-- Source: UK Find a Tender
-- Buyer: Leeds and York Partnership NHS Foundation Trust, trading as North of England NHS Commercial Procurement Collaborative ("NOE CPC")
-- Deadline: 2027-02-01T12:00:00Z
-- Estimated value: 2200000000.0 GBP
-
-## LLDC Project Portfolio Reporting System software
-- Source: UK Find a Tender
-- Buyer: London Legacy Development Corporation
-- Deadline: None
-
-## Remote Electronic Monitoring - Fisheries - pot based fishing effort
-- Source: UK Find a Tender
-- Buyer: NATURAL ENGLAND
-- Deadline: None
-- Estimated value: 200000.0 GBP
-
-## Oracle Legacy Systems Upgrade
-- Source: UK Find a Tender
-- Buyer: Ministry of Justice
-- Deadline: None
-- Estimated value: 10000000 GBP
-
-## TC158 - Adult Care Management Reablement System
-- Source: UK Find a Tender
-- Buyer: Bolton Metropolitan Borough Council
-- Deadline: 2027-01-25T12:00:00Z
-
-## Renewal of Cisco telephony system licences, maintenance, and support + Contact Centre.
-- Source: UK Find a Tender
-- Buyer: Sheffield Hallam University
-- Deadline: None
-
-## HS2 Partnering Programme
-- Source: UK Find a Tender
-- Buyer: High Speed Two (HS2) Limited
-- Deadline: None
-
-## Case Strategy App
-- Source: UK Find a Tender
-- Buyer: Crown Prosecution Service
-- Deadline: None
-- Estimated value: 1854630 GBP
-
-## National Non-Domestic Rates (NNDR) Service
-- Source: UK Find a Tender
-- Buyer: London Borough of Brent
-- Deadline: 2027-01-15T12:00:00+00:00
-- Estimated value: 3670000.0 GBP
-
-## Shared e-Procurement platform and finance system integration
-- Source: UK Find a Tender
-- Buyer: Dorset County Hospital NHS Foundation Trust
-- Deadline: None
-
-## UK Defence Sovereign AI Model Competition
-- Source: UK Find a Tender
-- Buyer: Ministry of Defence
 - Deadline: None
 
