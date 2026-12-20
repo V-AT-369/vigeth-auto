@@ -1,5 +1,5 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-19T05:37:35.735933+00:00
+Generated: 2026-12-20T05:30:45.526000+00:00
 
 ## Financial Transactions Data
 - Source: UK Find a Tender
@@ -412,9 +412,4 @@ Generated: 2026-12-19T05:37:35.735933+00:00
 - Source: UK Find a Tender
 - Buyer: Clackmannanshire Council
 - Deadline: 2027-01-14T12:00:00Z
-
-## School Data Reporting and Connectivity
-- Source: UK Find a Tender
-- Buyer: East Sussex County Council
-- Deadline: None
 
