@@ -1,5 +1,130 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-21T06:04:49.164091+00:00
+Generated: 2026-12-22T06:57:19.032816+00:00
+
+## IT Sourcing Contracts (Intercity)
+- Source: UK Find a Tender
+- Buyer: Anglian Water Services Ltd
+- Deadline: None
+- Estimated value: 26500000.0 GBP
+
+## Digital Twin - Network Model Manager
+- Source: UK Find a Tender
+- Buyer: NATIONAL GRID UK LIMITED
+- Deadline: None
+
+## Dynamic Market for Onsite and Private Wire Energy and Associated Service
+- Source: UK Find a Tender
+- Buyer: Government Commercial Agency
+- Deadline: None
+- Estimated value: 5000000000 GBP
+
+## Asset Management System
+- Source: UK Find a Tender
+- Buyer: mhs homes group
+- Deadline: None
+
+## Ordnance Survey Aerial Survey and Remote Sensing Programme
+- Source: UK Find a Tender
+- Buyer: ORDNANCE SURVEY LIMITED
+- Deadline: 2027-03-16T23:59:59+00:00
+- Estimated value: 26000000 GBP
+
+## Case Management Solution supporting the operational requirements of CCGANI
+- Source: UK Find a Tender
+- Buyer: Regional Business Services Organisation Procurement and Logistics Service
+- Deadline: None
+
+## Restricted to G Cloud 15 Provision of Network connectivity
+- Source: UK Find a Tender
+- Buyer: Rotherham Doncaster and South Humber NHS Foundation Trust
+- Deadline: 2027-01-22T12:00:00Z
+- Estimated value: 350000.0 GBP
+
+## Finance Selection Partner
+- Source: UK Find a Tender
+- Buyer: Anchor Hanover Group
+- Deadline: 2027-02-01T17:00:00Z
+
+## Research Delivery Data and Intelligence (RDDI)
+- Source: UK Find a Tender
+- Buyer: NHS Business Services Authority
+- Deadline: 2027-02-26T12:00:00Z
+- Estimated value: 30000000.0 GBP
+
+## Immigration and Asylum Biometric System (IABS) Market Engagement
+- Source: UK Find a Tender
+- Buyer: Home Office
+- Deadline: None
+- Estimated value: 134000000 GBP
+
+## IT Sourcing Contracts (Intercity)
+- Source: UK Find a Tender
+- Buyer: Anglian Water Services Ltd
+- Deadline: None
+- Estimated value: 26500000.0 GBP
+
+## Framework for Digital Office and Transformation Solutions (DOTS)
+- Source: UK Find a Tender
+- Buyer: Guy's and St Thomas' NHS Foundation Trust
+- Deadline: 2027-01-29T13:00:00Z
+- Estimated value: 735000000.0 GBP
+
+## Framework for Digital Office and Transformation Solutions (DOTS)
+- Source: UK Find a Tender
+- Buyer: Guy's and St Thomas' NHS Foundation Trust
+- Deadline: 2027-01-29T13:00:00Z
+- Estimated value: 735000000.0 GBP
+
+## Online Fraud Detection and Prevention Capabilities
+- Source: UK Find a Tender
+- Buyer: HM Revenue & Customs
+- Deadline: None
+
+## Retrofit for Missing Middle Households
+- Source: UK Find a Tender
+- Buyer: CONNECTED PLACES CATAPULT
+- Deadline: None
+
+## HAR6217 Whitechapel Idea Store Refurbishment Project 
+- Source: UK Find a Tender
+- Buyer: Tower Hamlets
+- Deadline: None
+- Estimated value: 700000.0 GBP
+
+## Transport Technology (Second Framework)
+- Source: UK Find a Tender
+- Buyer: Government Commercial Agency
+- Deadline: 2027-05-14T23:59:00+01:00
+- Estimated value: 3498000000 GBP
+
+## Identity Verification
+- Source: UK Find a Tender
+- Buyer: The Royal Mint
+- Deadline: None
+- Estimated value: 750000 GBP
+
+## Hybrid mail offsite Solution
+- Source: UK Find a Tender
+- Buyer: Bournemouth, Christchurch and Poole Council
+- Deadline: None
+- Estimated value: 4900000 GBP
+
+## Diagnostic and Capital Equipment and Related Accessories and Services
+- Source: UK Find a Tender
+- Buyer: SUPPLY CHAIN COORDINATION LIMITED
+- Deadline: 2027-01-07T15:00:00+00:00
+- Estimated value: 4325783082.0 GBP
+
+## Peaks & Plains - Asset Management System Replacement
+- Source: UK Find a Tender
+- Buyer: Cheshire Peaks and Plains Housing Trust Limited
+- Deadline: 2027-01-15T17:00:00Z
+- Estimated value: 600000 GBP
+
+## Corporate Geographic Information System (GIS)
+- Source: UK Find a Tender
+- Buyer: Oxford City Council
+- Deadline: 2027-01-28T12:00:00+00:00
 
 ## Financial Transactions Data
 - Source: UK Find a Tender
@@ -356,60 +481,4 @@ Generated: 2026-12-21T06:04:49.164091+00:00
 - Source: UK Find a Tender
 - Buyer: BBC (British Broadcasting Corporation)
 - Deadline: None
-
-## Digital Intelligence & Online Service Monitoring
-- Source: UK Find a Tender
-- Buyer: Ofcom
-- Deadline: None
-
-## PENTINE - Counter-CBRN Knowledge Management-RFI
-- Source: UK Find a Tender
-- Buyer: Defence Equipment and Support
-- Deadline: None
-- Estimated value: 30000000 GBP
-
-## Asset Management and Service Manager Solution
-- Source: UK Find a Tender
-- Buyer: West Yorkshire Combined Authority
-- Deadline: None
-- Estimated value: 1500000.0 GBP
-
-## Control Testing Laboratory Information Management
-- Source: UK Find a Tender
-- Buyer: MHRA
-- Deadline: None
-
-## Network and Data Cabling Framework
-- Source: UK Find a Tender
-- Buyer: Norfolk County Council
-- Deadline: None
-- Estimated value: 1200000 GBP
-
-## Supply, Installation and Support of Franchised Fleet Technology
-- Source: UK Find a Tender
-- Buyer: South Yorkshire Mayoral Combined Authority
-- Deadline: 2027-01-26T12:00:00Z
-- Estimated value: 51000000 GBP
-
-## Network and Data Cabling Framework
-- Source: UK Find a Tender
-- Buyer: Norfolk County Council
-- Deadline: None
-- Estimated value: 1200000 GBP
-
-## BAF26042 - Website Development & Managed Support Service
-- Source: UK Find a Tender
-- Buyer: Bron Afon Community Housing
-- Deadline: 2027-01-15T12:00:00+00:00
-- Estimated value: 50000.0 GBP
-
-## Shared e-Procurement platform and finance system integration
-- Source: UK Find a Tender
-- Buyer: Dorset County Hospital NHS Foundation Trust
-- Deadline: None
-
-## Leisure Management & Booking System
-- Source: UK Find a Tender
-- Buyer: Clackmannanshire Council
-- Deadline: 2027-01-14T12:00:00Z
 
