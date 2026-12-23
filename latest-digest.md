@@ -1,5 +1,82 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-22T06:57:19.032816+00:00
+Generated: 2026-12-23T06:25:28.639541+00:00
+
+## Contract for the Design, Development, Migration, Hosting and Support for Visit County Durham's Destination Websites and Digital Platforms
+- Source: UK Find a Tender
+- Buyer: Durham County Council
+- Deadline: 2027-01-27T10:00:00Z
+- Estimated value: 120000 GBP
+
+## BLCCPR00015 - Video Analytics
+- Source: UK Find a Tender
+- Buyer: BlueLight Commercial Limited
+- Deadline: None
+
+## Penetration Testing Services
+- Source: UK Find a Tender
+- Buyer: NHS England
+- Deadline: None
+
+## PRJ_31300 - WCC Heat Network Software
+- Source: UK Find a Tender
+- Buyer: Westminster City Council
+- Deadline: 2027-01-21T16:00:00+00:00
+- Estimated value: 300000 GBP
+
+## Network Connectivity
+- Source: UK Find a Tender
+- Buyer: BBC (British Broadcasting Corporation)
+- Deadline: None
+
+## Managed Service Contract Review
+- Source: UK Find a Tender
+- Buyer: Food Standards Agency
+- Deadline: None
+- Estimated value: 9000000.0 GBP
+
+## Managed Service Contract Review
+- Source: UK Find a Tender
+- Buyer: Food Standards Agency
+- Deadline: None
+- Estimated value: 9000000.0 GBP
+
+## WM5G Health Innovation Framework Agreement - First Reopening 2026
+- Source: UK Find a Tender
+- Buyer: WM5G LIMITED
+- Deadline: 2027-02-08T12:00:00Z
+- Estimated value: 30000000 GBP
+
+## TEN551 - Strategic ICT Partner
+- Source: UK Find a Tender
+- Buyer: CLANMIL HOUSING ASSOCIATION LIMITED
+- Deadline: 2027-02-10T16:00:00Z
+- Estimated value: 200000 GBP
+
+## ITT for Microsoft Licensing Agreement
+- Source: UK Find a Tender
+- Buyer: ROCHDALE BOROUGHWIDE HOUSING LIMITED
+- Deadline: 2027-01-22T17:00:00Z
+
+## Corporate Geographic Information System (GIS)
+- Source: UK Find a Tender
+- Buyer: Oxford City Council
+- Deadline: 2027-01-28T12:00:00+00:00
+
+## Asset Recovery IT Services
+- Source: UK Find a Tender
+- Buyer: POLICE DIGITAL SERVICE
+- Deadline: None
+
+## Corporate Geographic Information System (GIS)
+- Source: UK Find a Tender
+- Buyer: Oxford City Council
+- Deadline: 2027-01-28T12:00:00+00:00
+
+## E-ffective Governance Project: BDRIS Citizen Portal Design and Development
+- Source: UK Find a Tender
+- Buyer: British Council
+- Deadline: 2027-01-19T12:00:00Z
+- Estimated value: 61818.0 GBP
 
 ## IT Sourcing Contracts (Intercity)
 - Source: UK Find a Tender
@@ -352,133 +429,4 @@ Generated: 2026-12-22T06:57:19.032816+00:00
 - Buyer: Ministry of Defence
 - Deadline: None
 - Estimated value: 900000 GBP
-
-## BLCCPR00015 - Video Analytics
-- Source: UK Find a Tender
-- Buyer: BlueLight Commercial Limited
-- Deadline: None
-
-## Enterprise Data Platform Work Packages (Development and Support)
-- Source: UK Find a Tender
-- Buyer: Midlands Partnership Foundation Trust
-- Deadline: None
-
-## Preferred Reseller Agreement for Networking Hardware/Software
-- Source: UK Find a Tender
-- Buyer: NETWORK RAIL INFRASTRUCTURE LIMITED
-- Deadline: 2027-02-18T15:00:00+00:00
-- Estimated value: 42000000 GBP
-
-## Student Loans Company Security Assurance Services Premarket Engagement
-- Source: UK Find a Tender
-- Buyer: Student Loans Company
-- Deadline: None
-- Estimated value: 1500000.0 GBP
-
-## Student Loans Company Security Assurance Services Premarket Engagement
-- Source: UK Find a Tender
-- Buyer: Student Loans Company
-- Deadline: None
-- Estimated value: 1500000.0 GBP
-
-## Managed Service Provider for the IT Infrastructure
-- Source: UK Find a Tender
-- Buyer: NURSING AND MIDWIFERY COUNCIL
-- Deadline: None
-
-## Financial Planning and Analysis (FP&A) Solution
-- Source: UK Find a Tender
-- Buyer: National Oceanography Centre
-- Deadline: None
-
-## Pre market engagement Legal Case Management System
-- Source: UK Find a Tender
-- Buyer: London Borough of Croydon
-- Deadline: None
-
-## Provision of Consultancy Services for Phase 2 of the RiO Implementation Programme
-- Source: UK Find a Tender
-- Buyer: Swansea Bay University Health Board
-- Deadline: None
-
-## DATA GOVERNANCE SUPPORT
-- Source: UK Find a Tender
-- Buyer: Tyne and Wear Passenger Transport Executive T/A Nexus
-- Deadline: 2027-01-22T12:00:00Z
-- Estimated value: 200000.0 GBP
-
-## DHSC: Health Survey for England 2028-31
-- Source: UK Find a Tender
-- Buyer: Department of Health & Social Care
-- Deadline: 2027-02-17T12:00:00Z
-- Estimated value: 37200000.0 GBP
-
-## Professional Services
-- Source: UK Find a Tender
-- Buyer: Commercial Services Kent Ltd
-- Deadline: None
-
-## NEP Partner Framework
-- Source: UK Find a Tender
-- Buyer: Northumbria Healthcare NHS Foundation Trust
-- Deadline: 2027-02-15T12:00:00Z
-- Estimated value: 5000000.0 GBP
-
-## UK3 - Planned Procurement Notice
-- Source: UK Find a Tender
-- Buyer: Submarine Delivery Agency
-- Deadline: 2027-02-26T23:59:00+00:00
-- Estimated value: 1200000 GBP
-
-## Web Protection and Security Solution
-- Source: UK Find a Tender
-- Buyer: NHS Wales Shared Services Partnership-Procurement Services (hosted by Velindre University NHS Trust)
-- Deadline: None
-
-## TRCD3068 ATE Schools Pilot Programme
-- Source: UK Find a Tender
-- Buyer: Department for Transport
-- Deadline: None
-- Estimated value: 175000 GBP
-
-## Online Moderation Services and Technologies
-- Source: UK Find a Tender
-- Buyer: BBC (British Broadcasting Corporation)
-- Deadline: None
-
-## Online Moderation Services and Technologies
-- Source: UK Find a Tender
-- Buyer: BBC (British Broadcasting Corporation)
-- Deadline: None
-
-## Supply and Management of Microsoft 365 Charity Licences for St Basils
-- Source: UK Find a Tender
-- Buyer: ST BASILS
-- Deadline: 2027-01-04T15:00:00Z
-
-## SAP Cloud Enterprise Resource Planning (S/4 HANA inclusive of Enterprise Asset Management (EAM) and associated technology/applications) Implementation & Support Partner (ISP)
-- Source: UK Find a Tender
-- Buyer: Sellafield Limited
-- Deadline: None
-- Estimated value: 60000000.0 GBP
-
-## P1977 - Active H - Housing Management System
-- Source: UK Find a Tender
-- Buyer: Citizen Housing Group Ltd
-- Deadline: None
-
-## P1944 - CISCO ISE Licences and Professional Services
-- Source: UK Find a Tender
-- Buyer: Citizen Housing Group Ltd
-- Deadline: None
-
-## SPS-02319 Prisoner Records 2 (PR2) – Technical Change
-- Source: UK Find a Tender
-- Buyer: Scottish Prison Service
-- Deadline: None
-
-## Online Moderation Services and Technologies
-- Source: UK Find a Tender
-- Buyer: BBC (British Broadcasting Corporation)
-- Deadline: None
 
