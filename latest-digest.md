@@ -1,5 +1,67 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-23T06:25:28.639541+00:00
+Generated: 2026-12-24T06:35:18.478665+00:00
+
+## Strategy 2030 Delivery Partners Framework
+- Source: UK Find a Tender
+- Buyer: THE ROYAL ACADEMY OF ENGINEERING
+- Deadline: 2027-01-29T23:59:00Z
+- Estimated value: 450000 GBP
+
+## pro_25876 - Digital Display Screens (DDS) Service Support Contract 27-31
+- Source: UK Find a Tender
+- Buyer: National Highways Limited
+- Deadline: 2027-02-11T23:59:00+00:00
+- Estimated value: 1400000 GBP
+
+## Integrated Managed Security Operations Centre (SOC) and Security Information and Event Management (SIEM) Services
+- Source: UK Find a Tender
+- Buyer: Aston University
+- Deadline: None
+
+## UK1 Pipeline Notice - Service Desk
+- Source: UK Find a Tender
+- Buyer: Crown Prosecution Service
+- Deadline: None
+- Estimated value: 5707709 GBP
+
+## P2020 - Active Premium Support
+- Source: UK Find a Tender
+- Buyer: Citizen Housing Group Ltd
+- Deadline: None
+
+## Pan-Defra Case Investigation and Management Software Reprocurement
+- Source: UK Find a Tender
+- Buyer: DEPARTMENT FOR ENVIRONMENT, FOOD AND RURAL AFFAIRS
+- Deadline: None
+- Estimated value: 2000000.0 GBP
+
+## GBR Intranet Solution
+- Source: UK Find a Tender
+- Buyer: NETWORK RAIL INFRASTRUCTURE LIMITED
+- Deadline: None
+- Estimated value: 6000000 GBP
+
+## GBR Intranet Solution
+- Source: UK Find a Tender
+- Buyer: NETWORK RAIL INFRASTRUCTURE LIMITED
+- Deadline: None
+- Estimated value: 6000000 GBP
+
+## Technical Professional Services
+- Source: UK Find a Tender
+- Buyer: NATIONAL GRID UK LIMITED
+- Deadline: None
+
+## Asset Management and Service Manager Solution
+- Source: UK Find a Tender
+- Buyer: West Yorkshire Combined Authority
+- Deadline: None
+- Estimated value: 3000000.0 GBP
+
+## Supply and Management of Microsoft 365 Charity Licences for St Basils
+- Source: UK Find a Tender
+- Buyer: ST BASILS
+- Deadline: 2027-01-06T12:00:00Z
 
 ## Contract for the Design, Development, Migration, Hosting and Support for Visit County Durham's Destination Websites and Digital Platforms
 - Source: UK Find a Tender
@@ -326,107 +388,4 @@ Generated: 2026-12-23T06:25:28.639541+00:00
 - Buyer: University of Exeter
 - Deadline: 2027-01-26T12:00:00+00:00
 - Estimated value: 12800000 GBP
-
-## AT1540 - Revenues and Benefits Case Management System
-- Source: UK Find a Tender
-- Buyer: Luton Council
-- Deadline: None
-- Estimated value: 1000000.0 GBP
-
-## Great British Railways Online Retail Procurement
-- Source: UK Find a Tender
-- Buyer: DFT OPERATOR LIMITED
-- Deadline: None
-- Estimated value: 670000000.0 GBP
-
-## Waste Services Framework IV
-- Source: UK Find a Tender
-- Buyer: Guy's and St Thomas' NHS Foundation Trust
-- Deadline: None
-- Estimated value: 14000000000.0 GBP
-
-## PP-10203 Pyramid Schools Trust ICT
-- Source: UK Find a Tender
-- Buyer: The Pyramid Schools Trust
-- Deadline: None
-- Estimated value: 1325000 GBP
-
-## Curriculum Management, Timetabling & Room Booking Solution
-- Source: UK Find a Tender
-- Buyer: Bournemouth University
-- Deadline: 2027-01-27T12:00:00Z
-
-## Technology Delivery Partner (TDP) for Payments Strategic Initiatives
-- Source: UK Find a Tender
-- Buyer: BANK OF ENGLAND
-- Deadline: None
-- Estimated value: 100000000 GBP
-
-## Digital Primary Care Open Framework
-- Source: UK Find a Tender
-- Buyer: NHS England
-- Deadline: None
-- Estimated value: 838749369.0 GBP
-
-## Debt Advice Quality Framework (DAQF) Accreditation Scheme 2027
-- Source: UK Find a Tender
-- Buyer: MONEY AND PENSIONS SERVICE
-- Deadline: None
-- Estimated value: 322083.33 GBP
-
-## Provision of Clinical Coding Encoder and Audit Software
-- Source: UK Find a Tender
-- Buyer: Somerset NHS Foundation Trust
-- Deadline: 2027-01-15T12:00:00Z
-- Estimated value: 2000000.0 GBP
-
-## 2135 - RTPI Cloud Hosted System (Multi-lot)
-- Source: UK Find a Tender
-- Buyer: Aberdeenshire Council
-- Deadline: 2027-01-29T14:00:00Z
-
-## API and Public and Private Investment Tracking Database
-- Source: UK Find a Tender
-- Buyer: CENTRE FOR PROCESS INNOVATION LIMITED
-- Deadline: 2027-01-20T23:59:59+00:00
-
-## Provision, Implementation and Support of a Financial Management System and Associated Services
-- Source: UK Find a Tender
-- Buyer: Northern Ireland Assembly Commission
-- Deadline: 2027-02-12T15:00:00Z
-- Estimated value: 1567669 GBP
-
-## Provision of Document Management Systems
-- Source: UK Find a Tender
-- Buyer: Hull City Council
-- Deadline: None
-
-## Supply and Management of Microsoft 365 Charity Licences for St Basils
-- Source: UK Find a Tender
-- Buyer: ST BASILS
-- Deadline: 2027-01-06T12:00:00Z
-
-## Asset Management and Service Manager Solution
-- Source: UK Find a Tender
-- Buyer: West Yorkshire Combined Authority
-- Deadline: None
-- Estimated value: 1500000.0 GBP
-
-## Identity Verification
-- Source: UK Find a Tender
-- Buyer: The Royal Mint
-- Deadline: None
-- Estimated value: 200000 GBP
-
-## Asset Management and Service Manager Solution
-- Source: UK Find a Tender
-- Buyer: West Yorkshire Combined Authority
-- Deadline: None
-- Estimated value: 1500000.0 GBP
-
-## UK3 - Planned procurement notice - Project SPAAR (Suite for Probing AI Adversarial Robustness)
-- Source: UK Find a Tender
-- Buyer: Ministry of Defence
-- Deadline: None
-- Estimated value: 900000 GBP
 
