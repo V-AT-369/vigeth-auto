@@ -1,5 +1,23 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-24T06:35:18.478665+00:00
+Generated: 2026-12-25T06:47:26.479168+00:00
+
+## SCC - CM - Social Care Case Management Consultancy Services (LiquidLogic)
+- Source: UK Find a Tender
+- Buyer: Surrey County Council
+- Deadline: 2027-01-18T12:00:00Z
+- Estimated value: 83333.33 GBP
+
+## GBR Intranet Solution
+- Source: UK Find a Tender
+- Buyer: NETWORK RAIL INFRASTRUCTURE LIMITED
+- Deadline: None
+- Estimated value: 6000000 GBP
+
+## SCC - CM - Social Care Case Management Consultancy (LiquidLogic)
+- Source: UK Find a Tender
+- Buyer: Surrey County Council
+- Deadline: 2027-01-18T12:00:00Z
+- Estimated value: 83333.33 GBP
 
 ## Strategy 2030 Delivery Partners Framework
 - Source: UK Find a Tender
@@ -361,31 +379,4 @@ Generated: 2026-12-24T06:35:18.478665+00:00
 - Buyer: NI Water and its subsidiaries
 - Deadline: None
 - Estimated value: 8500000 GBP
-
-## Healthy Lifestyle Digital Rewards Programme
-- Source: UK Find a Tender
-- Buyer: London Borough of Hounslow
-- Deadline: 2027-01-25T13:00:00Z
-- Estimated value: 180000.0 GBP
-
-## EEP Data Pipeline and Dashboards
-- Source: UK Find a Tender
-- Buyer: YOUTH SPORT TRUST
-- Deadline: 2027-01-29T12:00:00Z
-
-## Managed ICT Service Partner
-- Source: UK Find a Tender
-- Buyer: The City of Edinburgh Council
-- Deadline: 2027-01-27T15:00:00Z
-
-## WH28 Exhibition AV Interactives Developer
-- Source: UK Find a Tender
-- Buyer: Natural History Museum
-- Deadline: None
-
-## Higher Education Operational and Financial Benchmarking Services Framework
-- Source: UK Find a Tender
-- Buyer: University of Exeter
-- Deadline: 2027-01-26T12:00:00+00:00
-- Estimated value: 12800000 GBP
 
