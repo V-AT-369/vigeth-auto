@@ -1,5 +1,5 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-25T06:47:26.479168+00:00
+Generated: 2026-12-26T06:29:31.261773+00:00
 
 ## SCC - CM - Social Care Case Management Consultancy Services (LiquidLogic)
 - Source: UK Find a Tender
