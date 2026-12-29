@@ -1,5 +1,10 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-28T07:15:07.743150+00:00
+Generated: 2026-12-29T07:34:35.091376+00:00
+
+## Pathology LIMS Upgrade
+- Source: UK Find a Tender
+- Buyer: BARKING, HAVERING AND REDBRIDGE UNIVERSITY HOSPITALS NHS TRUST
+- Deadline: None
 
 ## SCC - CM - Social Care Case Management Consultancy Services (LiquidLogic)
 - Source: UK Find a Tender
@@ -373,10 +378,4 @@ Generated: 2026-12-28T07:15:07.743150+00:00
 - Buyer: Government Commercial Agency
 - Deadline: None
 - Estimated value: 3498000000 GBP
-
-## T207  Scada
-- Source: UK Find a Tender
-- Buyer: NI Water and its subsidiaries
-- Deadline: None
-- Estimated value: 8500000 GBP
 
