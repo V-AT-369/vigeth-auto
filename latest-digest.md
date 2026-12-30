@@ -1,5 +1,5 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-29T07:34:35.091376+00:00
+Generated: 2026-12-30T07:01:53.037015+00:00
 
 ## Pathology LIMS Upgrade
 - Source: UK Find a Tender
@@ -339,43 +339,4 @@ Generated: 2026-12-29T07:34:35.091376+00:00
 - Source: UK Find a Tender
 - Buyer: The City of Edinburgh Council
 - Deadline: 2027-01-27T15:00:00Z
-
-## AI Triage and Care Navigation: NHS App Programme Procurement
-- Source: UK Find a Tender
-- Buyer: NHS Central East Integrated Care Board
-- Deadline: 2027-01-25T12:00:00Z
-- Estimated value: 400000.0 GBP
-
-## Renewal of Motorola KMF  refresh and Support
-- Source: UK Find a Tender
-- Buyer: The Police & Crime Commissioner for Sussex
-- Deadline: None
-
-## EHS Annual Software Licences
-- Source: UK Find a Tender
-- Buyer: Hull City Council
-- Deadline: None
-
-## Microsoft Fabric Implementation and Data Platform Transition Support
-- Source: UK Find a Tender
-- Buyer: CalMac Ferries Limited
-- Deadline: 2027-01-29T12:00:00Z
-- Estimated value: 1798000 GBP
-
-## Reablement at Home – Market Engagement Exercise 2026/27
-- Source: UK Find a Tender
-- Buyer: North Tyneside Borough Council
-- Deadline: None
-
-## New Treasury Management System
-- Source: UK Find a Tender
-- Buyer: THAMES WATER UTILITIES LIMITED
-- Deadline: None
-- Estimated value: 3000000 GBP
-
-## Transport Technology (Second Framework)
-- Source: UK Find a Tender
-- Buyer: Government Commercial Agency
-- Deadline: None
-- Estimated value: 3498000000 GBP
 
