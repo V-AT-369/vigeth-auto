@@ -1,5 +1,17 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-30T07:01:53.037015+00:00
+Generated: 2026-12-31T07:06:19.023493+00:00
+
+## Generic Identity Verification Service (GIDV)
+- Source: UK Find a Tender
+- Buyer: Home Office
+- Deadline: None
+- Estimated value: 175000000 GBP
+
+## Professional Services Framework
+- Source: UK Find a Tender
+- Buyer: Orbit Group Limited
+- Deadline: 2027-02-02T10:00:00+00:00
+- Estimated value: 169000000.0 GBP
 
 ## Pathology LIMS Upgrade
 - Source: UK Find a Tender
@@ -299,44 +311,4 @@ Generated: 2026-12-30T07:01:53.037015+00:00
 - Buyer: United Kingdom National Nuclear Laboratory
 - Deadline: 2027-01-25T10:00:00Z
 - Estimated value: 10000000.0 GBP
-
-## Integrated Screening Outcomes Surveillance Service (ISOSS): 2027
-- Source: UK Find a Tender
-- Buyer: NHS England
-- Deadline: 2027-01-22T12:00:00Z
-- Estimated value: 1403222.0 GBP
-
-## Managed ICT Service Partner
-- Source: UK Find a Tender
-- Buyer: The City of Edinburgh Council
-- Deadline: None
-
-## Oracle Legacy Systems Upgrade
-- Source: UK Find a Tender
-- Buyer: Ministry of Justice
-- Deadline: None
-- Estimated value: 10000000 GBP
-
-## Strategic Technology Services Partner
-- Source: UK Find a Tender
-- Buyer: United Kingdom National Nuclear Laboratory
-- Deadline: 2027-01-25T10:00:00+00:00
-- Estimated value: 10000000.0 GBP
-
-## Immigration and Asylum Biometric System (IABS) Market Engagement
-- Source: UK Find a Tender
-- Buyer: Home Office
-- Deadline: None
-- Estimated value: 134000000 GBP
-
-## DORS+ Managed Services and Hosting Procurement
-- Source: UK Find a Tender
-- Buyer: UKROED LIMITED
-- Deadline: 2027-02-19T12:00:00Z
-- Estimated value: 30000000 GBP
-
-## Managed ICT Service Partner
-- Source: UK Find a Tender
-- Buyer: The City of Edinburgh Council
-- Deadline: 2027-01-27T15:00:00Z
 
