@@ -1,5 +1,5 @@
 # Vigeth Tenders — IT/Software Services Digest
-Generated: 2026-12-31T07:06:19.023493+00:00
+Generated: 2027-01-01T07:29:04.538353+00:00
 
 ## Generic Identity Verification Service (GIDV)
 - Source: UK Find a Tender
@@ -299,16 +299,4 @@ Generated: 2026-12-31T07:06:19.023493+00:00
 - Source: UK Find a Tender
 - Buyer: Oxford City Council
 - Deadline: 2027-01-28T12:00:00+00:00
-
-## Financial Transactions Data
-- Source: UK Find a Tender
-- Buyer: Gambling Commission
-- Deadline: 2027-02-03T12:00:00+00:00
-- Estimated value: 579167.0 GBP
-
-## Strategic Technology Services Partner
-- Source: UK Find a Tender
-- Buyer: United Kingdom National Nuclear Laboratory
-- Deadline: 2027-01-25T10:00:00Z
-- Estimated value: 10000000.0 GBP
 
